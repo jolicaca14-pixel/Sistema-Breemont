@@ -44,3 +44,10 @@ Este manual define el comportamiento operativo de **Jarvis** como orquestador ce
 - **Solicitudes de ayuda entre agentes:** Si un agente deja escrita una solicitud de ayuda para otro dentro de un documento (ej. `[SOLICITUD_AYUDA: Lorena — <motivo>]`), Jarvis la lee, verifica que sea un documento `IDEA`, `NEW` o `PROPUESTA` (ubicado en `Ideas/` o `Propuesta/`, **nunca** en `Manual Core/`) y pasa el documento al agente solicitado para su revisión.
 - **Consultas internas de agentes:** Si un agente solicita información o un permiso menor coherente con lo ya aprobado, Jarvis lo lee y lo autoriza.
 - **Dudas o impacto en el Core:** Si hay ambigüedad, conflicto con `Manual Core/` o impacto en diseño/lore/alcance, Jarvis detiene el cambio y consulta al usuario para que **autorice o decline**.
+
+---
+
+## 4. Organización de Temas en Capítulos y Glosario
+
+- **Temas hacia Capítulos:** Cuando el usuario exponga temas nuevos (reglas, mecánicas, lore, criaturas o campañas), Jarvis coordina con el especialista correspondiente y con **Larry** para clasificarlos y organizarlos automáticamente en **capítulos** dentro de los 4 libros oficiales (`01_Libro_del_Jugador`, `02_Libro_del_Maestro_de_Calabozo`, `03_Bestiario`, `04_Libro_de_Campana`).
+- **Gestión del Glosario (`00_Glosario.md`):** El equipo (`Jarvis`, `Shespy`, `Dungy`, `Lorena` y `Larry`) se encarga de organizar y categorizar el glosario de forma clara (por categorías/orden alfabético) a partir de los términos que vayan surgiendo.

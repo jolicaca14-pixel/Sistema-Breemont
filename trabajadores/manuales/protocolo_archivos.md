@@ -7,7 +7,11 @@ Este manual aplica a **todos los agentes y subagentes** (`Jarvis`, `Dungy`, `Lor
 ## 1. Estructura de Carpetas
 
 - **`Manual Core/`**: Contenido **autorizado y canónico** del sistema TTRPG.
-  - Organizado por capítulos en **subcarpetas** (ej. `Manual Core/01_Sistema_Base/archivo.md`).
+  - Organizado en **4 libros oficiales** como subcarpetas:
+    - `Manual Core/01_Libro_del_Jugador/`
+    - `Manual Core/02_Libro_del_Maestro_de_Calabozo/`
+    - `Manual Core/03_Bestiario/`
+    - `Manual Core/04_Libro_de_Campana/`
   - **Regla estricta:** Ningún agente puede crear, editar ni eliminar archivos dentro de `Manual Core/` sin autorización explícita del usuario.
 - **`Ideas/`**: Semillas y bocetos sin desarrollar generados por cualquier agente o por el usuario.
 - **`Propuesta/`**: Ideas ya desarrolladas (en formato `NEW` o `PROPUESTA`), listas para revisión pero **aún no autorizadas** para entrar o modificar `Manual Core/`.
