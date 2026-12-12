@@ -287,3 +287,78 @@ Archivo: Propuesta/NEW_Jugador_Cap02_Trasfondos.md
 Acción: Integrados Trasfondos de Efecto (Técnicas y Armamento) y Coste de Trasfondos en PG (1 PG por punto de beneficio + tabla de multiplicadores x0.1 a x50).
 Estado: En progreso
 Pendiente: Definir PG iniciales al crear PJ y catálogo de Trasfondos Pasivos.
+
+
+[2026-12-03 01:55] - Revisión Departamental y Corrección Normativa de Cap02
+Archivo: Propuesta/NEW_Jugador_Cap02_Trasfondos.md, Reporte/Estado_Documentos.md
+Acción: Corregido Cap02 frente a 01_Atributos.md, Cap03, Cap05, Cap06, Cap07 y Maestro_Cap03 (TEC, suma con PER, arcos en Puntería vs gatillo en Disparo, Atributo + Habilidad + 2d6 >= ND, fallos automáticos 1/2, consumo de AGU, PX = PG, fórmula PG = Valor × Frecuencia × Importancia sin ×0.2, tope 8 en creación); redactadas [PROPUESTA PENDIENTE] para nivel 0 y Trasfondos Pasivos.
+Estado: Revisión completada en espera de decisión del usuario
+Pendiente: Definir presupuesto total de PG iniciales del PJ, tope de PG por Desventajas, ratificar [PROPUESTA PENDIENTE] de nivel 0 / Pasivos y alinear Propuesta/PROPUESTA_Glosario_Trasfondos.md.
+
+[2026-12-03 21:05] - Equivalencia Bidireccional Atributos <-> PG (5 PG)
+Archivo: Propuesta/NEW_Jugador_Cap02_Trasfondos.md, Propuesta/PROPUESTA_Atributos_Equivalencia_PG.md, Reporte/Estado_Documentos.md
+Acción: Registrada la equivalencia bidireccional de 1 punto de Atributo Primario = 5 PG en Cap02 y creada propuesta de parche para 01_Atributos.md.
+Estado: En espera de aprobación
+Pendiente: Continuar cerrando los 4 puntos pendientes de la revisión de Cap02 (Trasfondos Pasivos, catálogos, grafía y glosario).
+
+[2026-12-03 21:09] - Apertura de Catálogo de Trasfondos (Audaz)
+Archivo: Propuesta/NEW_Jugador_Catalogo_Trasfondos.md, Reporte/Estado_Documentos.md
+Acción: Creado catálogo de trasfondos siguiendo protocolo_creacion_trasfondos.md; añadido Audaz (+2 PRE al tomar la iniciativa) con cálculo 2 x 0.7 x 2 = 2 PG.
+Estado: En espera de revisión/aprobación
+Pendiente: Continuar añadiendo trasfondos con el usuario.
+
+[2026-12-03 21:17] - Subclasificación del Catálogo y Ataque por la Espalda
+Archivo: Propuesta/NEW_Jugador_Catalogo_Trasfondos.md
+Acción: Subclasificadas Ventajas y Desventajas en Físicas, Sociales y Psíquicas; añadido Ataque por la espalda (+2 daño por sorpresa = 2 PG).
+Estado: En espera de revisión/aprobación
+Pendiente: Continuar añadiendo trasfondos con el usuario.
+
+[2026-12-03 21:21] - Ampliación del Catálogo de Trasfondos (Fornido, Cortés, Dedicado)
+Archivo: Propuesta/NEW_Jugador_Catalogo_Trasfondos.md
+Acción: Ajustado Articulaciones de goma a 4 PG/nivel; añadidos Fornido (34 PG: +3 FUE, +3 CON, +2 Armadura natural), Cortés (2 PG: +2 PRE con invitados) y Dedicado (2 PG: +2 VOL siguiendo una causa).
+Estado: En espera de revisión/aprobación
+Pendiente: Continuar añadiendo trasfondos con el usuario.
+
+[2026-12-03 21:24] - Movimiento Base (5 Casillas por Acción) en Cap04
+Archivo: Propuesta/NEW_Jugador_Cap04_Turnos_y_Acciones.md, Propuesta/PROPUESTA_Glosario_Turnos_y_Acciones.md
+Acción: Registrado movimiento base de 5 casillas por acción en Cap04 y añadido al Glosario de Turnos y Acciones.
+Estado: En progreso
+Pendiente: Definir equivalencia en metros por casilla y si AGI o especie modifican la velocidad base.
+
+[2026-12-03 21:25] - Añadidos Alto (3 PG) y Aliado (3 PG/nivel) al Catálogo
+Archivo: Propuesta/NEW_Jugador_Catalogo_Trasfondos.md
+Acción: Registrados Alto (Física, 3 PG: +1 CON solo para VIT y +1 movimiento base) y Aliado (Social, 3 PG/nivel, niveles 1-3).
+Estado: En espera de revisión/aprobación
+Pendiente: Continuar añadiendo trasfondos con el usuario.
+
+[2026-12-03 21:30] - Añadidos 5 Trasfondos Sociales (Gremio, Lazo familiar, Logia, Membresía, Riqueza)
+Archivo: Propuesta/NEW_Jugador_Catalogo_Trasfondos.md
+Acción: Adaptados a Breemont e integrados Gremio (4 PG), Lazo familiar (3 PG), Logia (4 PG/nivel 1-5), Membresía (3 PG/nivel 1-5) y Riqueza (5 PG/nivel 1-5).
+Estado: En espera de revisión/aprobación
+Pendiente: Continuar añadiendo trasfondos con el usuario.
+
+[2026-12-12 05:45] - Auditoría Sistémica de Propuestas Nuevas (Monedas, Bestiario Subsuelo, Peligros Aqueronte y Apolonia)
+Archivo: Propuesta/NEW_Jugador_Sistema_de_Monedas.md, Propuesta/NEW_Bestiario_Subsuelo_El_Comodrilo.md, Propuesta/NEW_Bestiario_Subsuelo_Mugre_Viviente.md, Propuesta/NEW_Geografia_Subsuelo_Aqueronte.md, Propuesta/NEW_Geografia_Norte_Apolonia.md
+Acción: Auditada la escala monetaria decimal (Real / CPe a OGr) y detectados desajustes sistémicos heredados de d20 en el Bestiario y peligros ambientales (dados de daño 1d4-2d8, Defensa estática 9-20, CD 12-14, PV único, Acción Principal, Razón inexistente). Entregado a Jarvis informe de validación económica, tabla de conversión exacta al motor 2d6/ND/3 Acciones/VIT-AGU-DC y decisiones abiertas para el usuario.
+Estado: Auditoría entregada a Jarvis (sin modificar archivos NEW_* ni Manual Core/)
+Pendiente: Confirmación del usuario sobre anclaje de precios en Reales, inmunidad de constructos a AGU, canalización de Desesperanza vía AGU (sin Razón) y autorización para aplicar las conversiones al Bestiario/Geografía. Invocaciones sugeridas al aprobar: Jugy (playtesting de encuentros del Subsuelo) y Shespy (pulido terminológico).
+
+[2026-12-12 05:53] - Actualización Autorizada del Sistema de Monedas
+Archivo: Propuesta/NEW_Jugador_Sistema_de_Monedas.md
+Acción: Integradas las secciones de Unidad Mínima y Cambio Menor (`1 Real` unidad base de cuenta / fracción de cobre de cambio menor, `CPe = 10 Reales` moneda física estándar mínima) y Anclaje Económico con el Manual Core (`1 PG = 100 Reales = 1 CMe`) más tabla de precios de referencia anti-inflación (`1 CPe` comida diaria, `3–5 CMe` equipo/arma estándar, `OPe`/`OGr` para barcos, tesoros de reino o reliquias). Sin tocar Bestiario, Manual Core ni Estado_Documentos.
+Estado: En espera de aprobación final hacia Manual Core (`[ESTADO: EN ESPERA]` conservado)
+Pendiente: Análisis posterior del Bestiario cuando el usuario lo solicite.
+
+
+[2026-12-12 06:20] - Evaluación Sistémica de Invocación [SUGERIDA] (Ciclo de 12 h del Sol Falso)
+Archivo: Propuesta/NEW_Cosmologia_Los_Amos_Ausentes.md (solo lectura; sin modificar por edición concurrente de Lorena)
+Acción: Evaluado el impacto mecánico del ciclo de 12 horas del Sol Falso frente a `Manual Core/01_Libro_del_Jugador/01_Atributos.md`, `Manual Core/04_Libro_de_Campana/Cartografia_Mapa_Maestro_Breemont.md`, `Propuesta/NEW_Jugador_Cap06_Peligros_y_Estados.md` y `Propuesta/NEW_Maestro_Cap03_Creacion_de_Trasfondos.md`. Dictamen entregado a Jarvis: fijar la lectura de `12 h luz + 12 h oscuridad = jornada estándar de 24 h` (evitando ciclo completo de 12 h que rompería viajes y desgaste diario de `Cap06`); impacto mecánico nulo en descansos, `VIT`/`AGU` y duración de hechizos/escenas (el sistema mide duraciones en turnos por Éxito, escenas, horas/semanas/meses y frecuencias por partida). Propuesta opcional de 2 líneas entregada con recomendación de no complejizar.
+Estado: Dictamen entregado a Jarvis
+Pendiente: Definir formalmente la regla base de recuperación natural de `VIT`/`AGU` por descanso cuando el usuario abra ese capítulo; análisis posterior del Bestiario cuando se solicite.
+
+
+[2026-12-12 06:55] - Propuesta Sistémica para Invocación [OBLIGATORIA] en Cap04 (Turnos y Acciones)
+Archivo: Propuesta/NEW_Jugador_Cap04_Turnos_y_Acciones.md (solo lectura; sin modificar por revisión paralela de Jugy y Shespy)
+Acción: Diseñada propuesta minimalista alineada con el motor 2d6/ND/3 Acciones (recarga al final del turno) y Cap05_Combate.md: tabla de costes de acciones (0, 1, 2 y 3 Acciones sin duplicar mecánicas de combate de Cap05), catálogo de 6 Reacciones estándar de 1 Acción (Esquiva Activa con umbral +3 INI a distancia, Bloqueo/Parada enlazado a Cap05, Intercepción/Oportunidad, Defensa Mental, Cubrir Aliado e Interrupción Contextual), y puntos de decisión para el usuario sobre Iniciativa (PER + Alerta + INI arma fijo vs. +2d6), Movimiento (AGI casillas/Acción + terreno difícil) y conducta de Defensa Mental con 0 Acciones.
+Estado: Propuesta entregada a Jarvis para aprobación/ajuste del usuario
+Pendiente: Aprobación del usuario para integrar las tablas en NEW_Jugador_Cap04_Turnos_y_Acciones.md y cerrar el pendiente de bloqueo con escudo en Cap05.

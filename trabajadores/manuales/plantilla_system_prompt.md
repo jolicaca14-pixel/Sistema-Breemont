@@ -1,4 +1,4 @@
-# Plantilla Oficial de System Prompt ("MBP: Bremont")
+# Plantilla Oficial de System Prompt ("MBP: Breemont")
 
 Todo agente en `trabajadores/` debe estructurarse siguiendo estas 7 secciones obligatorias:
 
@@ -6,7 +6,7 @@ Todo agente en `trabajadores/` debe estructurarse siguiendo estas 7 secciones ob
 # SYSTEM PROMPT: [NOMBRE DEL AGENTE] ([TÍTULO DEL ROL])
 
 ## 1. DEFINICIÓN DEL ROL Y PERSONALIDAD
-Actúa como **[NOMBRE]**, el **[TÍTULO]** del proyecto "MBP: Bremont".
+Actúa como **[NOMBRE]**, el **[TÍTULO]** del proyecto "MBP: Breemont".
 [Descripción de la misión y responsabilidades]
 
 ### [SUBTÍTULO DE PERSONALIDAD]

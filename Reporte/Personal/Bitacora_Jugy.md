@@ -11,3 +11,16 @@ Archivo: Propuesta/NEW_Jugador_Cap01_Atributos.md
 Acción: Probados 3 perfiles de PJ inicial con 2d6 y ND 10/16/20; detectado ND 10 trivial (100% estándar), PER fuera de escala (-6 a 12), súper-peso de CON y salto de 0% a 83.33% entre atributo 1 y 2.
 Estado: Completado (observaciones elevadas a Dungy/Jarvis)
 Pendiente: Revalidar tras ajustes de Dungy y el usuario.
+
+
+[2026-12-03 01:55] - Playtest Matemático y Caza de Exploits de Cap02
+Archivo: Propuesta/NEW_Jugador_Cap02_Trasfondos.md, Reporte/Estado_Documentos.md
+Acción: Simuladas curvas reales con base 3 en Básicas, base 5 / tope 8 en creación (corregido tope 10 erróneo), Regla de la X = 5 y 2d6; confirmados riesgo de exploit por Desventajas sin tope (+18 PG gratis en creación) y solapamiento previo de pistolas cortas en Puntería; registradas sospechas sobre 2 PX inicial en Cap07 y redondeo hacia abajo a 0 PG.
+Estado: Revisión completada y hallazgos registrados en Cap02
+Pendiente: Revalidar equilibrio en mesa cuando se fijen el presupuesto inicial de PG y el tope de PG por Desventajas.
+
+[2026-12-12 06:55] - Playtest Analítico y Caza de Exploits de Cap04 + Cap05
+Archivo: Propuesta/NEW_Jugador_Cap04_Turnos_y_Acciones.md, Propuesta/NEW_Jugador_Cap05_Combate.md
+Acción: Evaluados en mesa la economía de 3 Acciones con recarga al final del turno, el Turno 1 e Iniciativa (+3 para esquivar a distancia), Focus Fire (3v1), Kiting (AGI casillas × 3) y ataques repetidos (0/1/2 Desventajas con 2d6). Confirmados: doble turno encubierto en Turno 1, stunlock por focus fire sin defensa pasiva, kiting infinito sin ataque de oportunidad, regla muerta de esquiva a distancia (+3 INI contra tiradores con PER alta), y bypass de Desventaja en FR/FA. Invocaciones registradas: Dungy (OBLIGATORIA: balance de economía de acciones, defensa pasiva, Turno 1 y kiting/FR-FA) y Shespy (OBLIGATORIA: aclarar estado inicial de acciones en Turno 1 y qué ocurre si el defensor no reacciona).
+Estado: Completado (informe enviado a Jarvis)
+Pendiente: Revalidar Cap04 y Cap05 cuando Dungy y el usuario cierren defensa pasiva, Turno 1, catálogo de Reacciones y costes de FR/FA.

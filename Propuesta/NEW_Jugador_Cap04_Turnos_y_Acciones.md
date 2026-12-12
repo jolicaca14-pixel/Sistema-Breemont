@@ -16,6 +16,7 @@ Cada personaje dispone de **3 Acciones** por ciclo de turno, las cuales se recar
 > *Consecuencia táctica:* Como recargas al final de tu turno, empiezas la ronda ajena con tus **3 Acciones frescas**; la decisión constante es si quemarlas en **Reacciones** durante los turnos enemigos (llegando a tu turno sin acciones para actuar) o reservarlas para tu propio turno.
 
 - **Coste estándar:** Por regla general, cada acción que realiza el personaje (moverse, atacar, usar una habilidad, etc.) cuesta **`1` Acción** *(salvo maniobras o conjuros específicos que indiquen otro coste)*.
+- **Movimiento base:** Desplazarse cuesta **`1` Acción** y permite recorrer **`5` casillas (`1` casilla = `1` metro)** por acción en un personaje estándar *(hasta `15 m` usando las `3` Acciones)*. Tanto la **`Agilidad (AGI)`** como la **Especie** (y ventajas como `Alto [+1]`) modifican esta velocidad base *(fórmula propuesta: `AGI` casillas por acción + modificadores de Especie/rasgos, lo que da exactamente `5` casillas con `AGI 5`)*.
 - **Ataques repetidos (Penalización por Desventaja):** Si el personaje repite un ataque dentro del mismo turno, **cada ataque subsecuente acumula `1` Desventaja** (el 1.º ataque se tira normal; el 2.º ataque con `1` Desventaja; el 3.º ataque con `2` Desventajas). *(Ver Capítulo 3 para la mecánica de Desventaja con dados negros.)*
 
 - **Iniciativa:** Al comenzar una escena o combate, el orden de turnos se determina mediante **`PER + Alerta`** *(pendiente confirmar si es valor fijo o tirada de `PER + Alerta + 2d6`)*.

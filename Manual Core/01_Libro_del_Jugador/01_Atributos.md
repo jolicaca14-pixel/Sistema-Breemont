@@ -9,6 +9,10 @@ Los **Atributos** son los números fundamentales que definen el estado físico y
   - Todos los **Atributos Primarios comienzan en `5`**.
   - Para mejorar un atributo es necesario **mover puntos entre ellos en proporción `1:1`** (restar `1` de un atributo para sumar `1` a otro).
   - Ningún **Atributo Primario** puede superar **`8`** en creación *(los niveles `9–10` y superiores se alcanzan mediante progresión en partida)*; ningún **Atributo Primario** de un personaje jugador (`PJ`) puede quedar por debajo de **`1`**.
+  - **Equivalencia con Puntos de Generación (`PG`):** Cada **`1` punto de Atributo Primario equivale a `5 PG` de forma bidireccional** en creación de personaje:
+    - Subir **`+1`** a un Atributo Primario *(desde `5` hasta el tope de `8` en creación)* cuesta **`5 PG`**.
+    - Bajar **`-1`** a un Atributo Primario *(desde `5` hasta el mínimo de `1`)* otorga **`+5 PG`** adicionales.
+    *(El intercambio `1:1` entre dos atributos sigue siendo neutro: `+5 PG - 5 PG = 0 PG`.)*
 
 ### Escala de Niveles de Atributo
 - **`0` o menos:** Ausencia total del atributo; impide realizar acciones asociadas (inaccesible para un `PJ`).

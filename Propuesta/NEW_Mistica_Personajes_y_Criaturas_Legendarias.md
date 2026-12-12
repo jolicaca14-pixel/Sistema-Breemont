@@ -15,7 +15,7 @@ CONTENIDO DEL DOCUMENTO:
 - **Kaiser, el Rey de la Montaña:** Un legendario gigante de piedra que, según los cuentos de los enanos, podía levantar montañas con sus propias manos. Su "puño" es el símbolo máximo de la fuerza de la tierra.
 - **El Rey de Hierro:** El último gran monarca de los enanos de la Ciudadela de Acero. Era un maestro del magnetismo, capaz de moldear el metal con la mente y crear prisiones inquebrantables.
 - **Nosferatu:** Un antiguo linaje de vampiros originario de Sylkaria. Su líder más famoso, Valerius, el Conde Eterno, codificó las leyes de la muerte. Se les recuerda por su habilidad para corromper la sangre y el alma.
-- **Lady Aranea:** Figura histórica de la Era de los Conflictos y patrona de los espías. Perfeccionó técnicas de ocultación y trampas de sombra, moviéndose como una "Viuda Negra" entre las sombras de las mansiones de Bremont.
+- **Lady Aranea:** Figura histórica de la Era de los Conflictos y patrona de los espías. Perfeccionó técnicas de ocultación y trampas de sombra, moviéndose como una "Viuda Negra" entre las sombras de las mansiones de Breemont.
 
 ---
 

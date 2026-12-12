@@ -1,28 +1,28 @@
 TITULO: [TIPO: PROPUESTA]_Glosario_Trasfondos.md
 CLASIFICACIÓN: [clasificacion: GLOSARIO_SISTEMA]
 OBJETIVO_CORE: Manual Core/01_Libro_del_Jugador/00_Glosario.md
-SECCION_AFECTADA: ## 1. Términos de Reglas y Mecánicas
-AUTOR: Jarvis / Dungy (base aportada por el usuario)
+SECCION_AFECTADA: ## 1. Términos de Reglas y Mecánicas (intercalación alfabética)
+AUTOR: Jarvis / Dungy (alineado con Cap02_Trasfondos y Shespy)
 
 CONTENIDO DEL DOCUMENTO:
 ### Cambio propuesto en `Manual Core/01_Libro_del_Jugador/00_Glosario.md`
-Agregar bajo `## 1. Términos de Reglas y Mecánicas`:
+Agregar (intercalando en orden alfabético) bajo `## 1. Términos de Reglas y Mecánicas`:
 
-- **Habilidades Adquiridas:** Subtipo de Trasfondos Activos obtenido mediante estudio formal o práctica deliberada en un campo especializado (no se adquieren de forma espontánea en la infancia).
-- **Habilidades Básicas:** Subtipo de Trasfondos Activos adquirido de manera natural durante los primeros años de vida en Breemont, sin importar el estilo de vida ni la casta de origen; todos los personajes comienzan con ellas a nivel `3`.
-- **Pericias:** Subtipo de Trasfondos Activos (habilidades profesionales) accesible únicamente mediante un trasfondo compatible; toda tirada sin niveles en una Pericia produce fallo automático sin importar el valor del Atributo.
-- **Talentos:** Subtipo de Trasfondos Activos que confiere facultades extraordinarias o sobrehumanas (como magia salvaje sin conjuros o dones psíquicos), disponibles según las reglas de ambientación aprobadas por el Maestro de Calabozo.
-- **Trasfondos:** Conjunto de rasgos que describen la historia, formación, competencias aprendidas y circunstancias del personaje más allá de sus Atributos innatos; se dividen en Trasfondos Activos y Trasfondos Pasivos.
-- **Trasfondos Activos:** Rama de los Trasfondos (también llamada *Habilidades*) que el personaje activa a voluntad; avanzan por niveles, suman su puntuación al Atributo Primario correspondiente y respetan el tope máximo fijado por el Maestro de Calabozo (`[POR DEFINIR: regla de la X]`).
-- **Trasfondos Pasivos:** `[POR DEFINIR]` Rama de los Trasfondos destinada a recoger rasgos permanentes de origen, estatus, recursos o antecedentes ocupacionales que no se activan como tirada voluntaria de habilidad.
+- **Habilidades Adquiridas:** Trasfondos Activos obtenidos mediante estudio, oficio o práctica posterior; parten en nivel `0` y permiten intentar tiradas (`Atributo + 0 + 2d6`), salvo tareas técnicas con Desventaja o imposibilidad evidente.
+- **Habilidades Básicas:** Ocho competencias universales (`Alerta`, `Atletismo`, `Concentración`, `Educación`, `Pelea`, `Persuasión`, `Puntería` y `Sigilo`) adquiridas en la infancia que todo `PJ` inicia en nivel `3`.
+- **Pericias:** Habilidades profesionales altamente especializadas que exigen un trasfondo ocupacional compatible para adquirirse; cualquier tirada sin al menos un nivel en la Pericia resulta en fallo automático (ni siquiera un Crítico evita el fallo).
+- **Puntos de Generación (`PG`):** Moneda de creación de personaje (`30 PG` iniciales en Breemont; `1` punto de Atributo Primario equivale bidireccionalmente a `5 PG`) usada para adquirir Especie, Clase, Trasfondos y equipo.
+- **Regla de la X (`X = 5`):** Límite estándar de `5` niveles para las Habilidades, dentro del techo fijado por el Maestro de Calabozo.
+- **Talentos:** Habilidades especiales que otorgan facultades extraordinarias o sobrehumanas (magia salvaje, dones psíquicos o sintonías singulares); en nivel `0` no son utilizables (fallo automático).
+- **Trasfondos:** Conjunto de rasgos que definen el aprendizaje, dones, origen, equipo y circunstancias del `PJ`, divididos en Activos, Pasivos y de Efecto; su coste en creación sigue la fórmula `Valor × Frecuencia × Importancia` (redondeo hacia abajo).
+- **Trasfondos Activos (Habilidades):** Competencias prácticas activadas a voluntad del jugador que suman su nivel al Atributo correspondiente (no confundir con el Atributo Primario `Técnica [TEC]`).
+- **Trasfondos de Efecto:** Técnicas, conjuros o piezas de armamento que requieren superar una tirada previa para desplegar su efecto.
+- **Trasfondos Pasivos:** Rasgos permanentes (ventajas, desventajas, origen, estatus, aliados o profesiones) que no se activan a voluntad, sino automáticamente según su Frecuencia; las Desventajas otorgan `PG` adicionales sin límite fijo bajo criterio del Maestro de Calabozo.
 
 OTROS DEPARTAMENTOS:
-- **[SUGERIDA] Shespy (Edición y Estilo):** Validar redacción y orden alfabético al integrarse en `00_Glosario.md`, asegurando coherencia con la entrada de **Atributos** y la distinción frente a **Habilidad (`HAB`)**.
-- **[SUGERIDA] Dungy (Sistemas y Mecánicas):** Completar la definición de **Trasfondos Pasivos** y el detalle de la *regla de la X* cuando queden cerrados en el Capítulo 2.
+- **[SUGERIDA] Shespy (Edición y Estilo):** Validación final al intercalar alfabéticamente en `00_Glosario.md`.
 
 OBSERVACIONES TÉCNICAS:
-- Clasificado como `PROPUESTA` porque añade entradas a un archivo ya existente en `Manual Core/` (`00_Glosario.md`).
-- Redacción original en español adaptada a *MBP: Bremont* y coherente con `Propuesta/NEW_Jugador_Cap02_Trasfondos.md`.
-- Incluye marcador explícito `[POR DEFINIR]` para **Trasfondos Pasivos** y la *regla de la X*.
+- Actualizado y alineado con `NEW_Jugador_Cap02_Trasfondos.md` (`TEC`, `30 PG`, `1 Atributo = 5 PG`, `Regla de la X = 5`, nivel `0` en Adquiridas/Talentos, `Trasfondos Pasivos` y `Trasfondos de Efecto`).
 
 [ESTADO: EN ESPERA]

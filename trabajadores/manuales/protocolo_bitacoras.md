@@ -1,6 +1,6 @@
 # Protocolo de Bitácoras Personales
 
-Este manual regula el registro cronológico de trabajo de todos los agentes del proyecto **"MBP: Bremont"**.
+Este manual regula el registro cronológico de trabajo de todos los agentes del proyecto **"MBP: Breemont"**.
 
 ---
 

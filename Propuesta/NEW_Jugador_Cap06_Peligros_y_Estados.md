@@ -57,6 +57,6 @@ OTROS DEPARTAMENTOS:
 
 OBSERVACIONES TÉCNICAS:
 - Capítulo 6 del **Libro del Jugador** (`Manual Core/01_Libro_del_Jugador/06_Peligros_y_Estados.md`).
-- Adaptado íntegramente a la terminología de *MBP: Bremont* (`VIT`, `AGU`, `ND`, `Éxitos`, `Maestro de Calabozo`).
+- Adaptado íntegramente a la terminología de *MBP: Breemont* (`VIT`, `AGU`, `ND`, `Éxitos`, `Maestro de Calabozo`).
 
 [ESTADO: EN ESPERA]

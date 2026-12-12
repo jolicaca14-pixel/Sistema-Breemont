@@ -1,7 +1,7 @@
 # Protocolo de Creación de Nuevos Trasfondos (Skill Operativa del Equipo)
 
 > **Fuente de verdad mecánica:** `Propuesta/NEW_Maestro_Cap03_Creacion_de_Trasfondos.md` (futuro `Manual Core/02_Libro_del_Maestro_de_Calabozo/03_Creacion_de_Trasfondos.md`).
-> **Aplica a:** `Dungy`, `Lorena`, `Davinci`, `Jugy`, `Shespy` y `Jarvis` siempre que se diseñe una ventaja, desventaja, habilidad, arma, conjuro, técnica marcial, invocación o implante para **MBP: Bremont**.
+> **Aplica a:** `Dungy`, `Lorena`, `Davinci`, `Jugy`, `Shespy` y `Jarvis` siempre que se diseñe una ventaja, desventaja, habilidad, arma, conjuro, técnica marcial, invocación o implante para **MBP: Breemont**.
 
 ---
 

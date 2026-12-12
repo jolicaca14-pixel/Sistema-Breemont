@@ -6,7 +6,7 @@ AUTOR: Dungy (reglas aportadas por el usuario)
 CONTENIDO DEL DOCUMENTO:
 # Capítulo 3: Creación de Nuevos Trasfondos
 
-Este sistema permite al **Maestro de Calabozo** diseñar prácticamente cualquier elemento equilibrado para **MBP: Bremont**: desde ventajas, desventajas o nuevas habilidades hasta armas, hechizos, mejoras de vehículos o poderes singulares, respondiendo **9 puntos clave**.
+Este sistema permite al **Maestro de Calabozo** diseñar prácticamente cualquier elemento equilibrado para **MBP: Breemont**: desde ventajas, desventajas o nuevas habilidades hasta armas, hechizos, mejoras de vehículos o poderes singulares, respondiendo **9 puntos clave**.
 
 ## Los 9 Puntos de Diseño *(completos)*
 
@@ -149,6 +149,6 @@ OTROS DEPARTAMENTOS:
 
 OBSERVACIONES TÉCNICAS:
 - Capítulo 3 del **Libro del Maestro de Calabozo** (`Manual Core/02_Libro_del_Maestro_de_Calabozo/03_Creacion_de_Trasfondos.md`).
-- Adaptado íntegramente a *MBP: Bremont* (`AGI`, `PRE`, `TEC`, `VOL`, `AGU`, `VIT`, `PDE`, `Maestro de Calabozo`); las 8 preguntas quedaron completas.
+- Adaptado íntegramente a *MBP: Breemont* (`AGI`, `PRE`, `TEC`, `VOL`, `AGU`, `VIT`, `PDE`, `Maestro de Calabozo`); las 8 preguntas quedaron completas.
 
 [ESTADO: EN ESPERA]
