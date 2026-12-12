@@ -1,9 +1,3 @@
-TITULO: [TIPO: NEW]_Jugador_Cap06_Peligros_y_Estados.md
-CLASIFICACIÓN: [clasificacion: SISTEMAS_MECANICAS]
-DESTINO_CORE: Manual Core/01_Libro_del_Jugador/06_Peligros_y_Estados.md
-AUTOR: Dungy (reglas aportadas por el usuario)
-
-CONTENIDO DEL DOCUMENTO:
 # Capítulo 6: Peligros Ambientales, Sustancias Nocivas y Estados
 
 ## 1. Sustancias y Elementos Nocivos
@@ -48,15 +42,3 @@ Efectos sobrenaturales como petrificación, parálisis arcana o encantamientos s
 - **Inconsciencia (`0 AGU`):** Si llega a `0` puntos de `AGU`, queda **inconsciente (K.O.)** hasta recuperar al menos **`10` puntos de `AGU`**.
 
 *(Esta guía es orientativa; el **Maestro de Calabozo** adaptará la frecuencia o gravedad de peligros particulares de Breemont —como la Plaga de Cristal o la humedad ácida de Aqueronte— con criterio común.)*
-
----
-
-OTROS DEPARTAMENTOS:
-- **[SUGERIDA] Dungy (Sistemas y Mecánicas):** Vincular los niveles de esta tabla con peligros específicos de Breemont (Plaga de Cristal, Zumbido de 20Hz, Zona Muerta) cuando se desarrolle el *Libro del Maestro de Calabozo*.
-- **[SUGERIDA] Shespy (Edición y Estilo):** Revisión final antes de promover a `Manual Core/`.
-
-OBSERVACIONES TÉCNICAS:
-- Capítulo 6 del **Libro del Jugador** (`Manual Core/01_Libro_del_Jugador/06_Peligros_y_Estados.md`).
-- Adaptado íntegramente a la terminología de *MBP: Breemont* (`VIT`, `AGU`, `ND`, `Éxitos`, `Maestro de Calabozo`).
-
-[ESTADO: EN ESPERA]

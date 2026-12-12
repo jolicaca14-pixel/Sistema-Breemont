@@ -1,9 +1,3 @@
-TITULO: [TIPO: NEW]_Jugador_Cap05_Combate.md
-CLASIFICACIÓN: [clasificacion: SISTEMAS_MECANICAS]
-DESTINO_CORE: Manual Core/01_Libro_del_Jugador/05_Combate.md
-AUTOR: Dungy (reglas aportadas por el usuario)
-
-CONTENIDO DEL DOCUMENTO:
 # Capítulo 5: Combate
 
 ## 1. Ataque a Distancia
@@ -62,16 +56,3 @@ Los **Puntos de Daño Estructural (`PDE`)** cumplen el papel de la `VIT` para ob
   - *Fuego automático (`FA`):* Barre una zona en `1` sola acción consumiendo parte o toda la `CAD`; otorga **`+1` a Puntería y `+1` al Daño por cada `5` disparos** (o fracción superior a `2`), repartidos a partes iguales entre los blancos en la zona.
 - **Tamaño (`TAM`):** Guía orientativa de porte: **Pequeño (`P`)**, **Mediano (`M`)**, **Grande (`G`)** y **Muy Grande (`MG`)**.
 - **Recarga (`R`):** Número de proyectiles que se recargan en un turno *(si no se indica cifra, recarga completa en `1` turno)*. En armas de energía o arcanas con carga ilimitada *(opcional)*, indica el tiempo de enfriamiento tras agotar su cadencia.
-
----
-
-OTROS DEPARTAMENTOS:
-- **[OBLIGATORIA] Dungy (Sistemas y Mecánicas):** Completar ataque cuerpo a cuerpo, reacciones defensivas y fórmula de daño letal/no letal.
-- **[SUGERIDA] Jugy (Playtesting):** Validar el tiempo de combate y el balance entre `VIT`/`AGU`/`DC` frente al daño de armas.
-- **[SUGERIDA] Shespy (Edición y Estilo):** Revisión final antes de promover a `Manual Core/`.
-
-OBSERVACIONES TÉCNICAS:
-- Capítulo 5 del **Libro del Jugador** (`Manual Core/01_Libro_del_Jugador/05_Combate.md`).
-- Umbral de ventaja de Iniciativa para esquivar proyectiles fijado en **`3` puntos** por indicación del usuario.
-
-[ESTADO: EN ESPERA]

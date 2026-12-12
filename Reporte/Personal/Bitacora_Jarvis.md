@@ -216,3 +216,94 @@ Archivo: Manual Core/04_Libro_de_Campana/Declaracion_de_Breemont.md, Reporte/Est
 Acción: Trasladada Declaración de Breemont a Manual Core/04_Libro_de_Campana/; registradas en Estado_Documentos.md las solicitudes del usuario de hacer las revisiones de Dungy y Jugy sobre NEW_Jugador_Cap02_Trasfondos.md como propuestas aparte; preparado respaldo completo en Git.
 Estado: En progreso (respaldo Git en curso)
 Pendiente: Crear propuestas aparte de Dungy y Jugy para Cap02_Trasfondos, cerrar 5 decisiones de Cap04, y generar 6 mapas regionales + 6 guías visuales pendientes.
+
+[2026-12-12 03:00] - Aprobación y Traslado a Manual Core: Cap02 Trasfondos
+Archivo: Manual Core/01_Libro_del_Jugador/02_Trasfondos.md, Reporte/Estado_Documentos.md
+Acción: Trasladado Capítulo 2 (Trasfondos) a Manual Core/01_Libro_del_Jugador/02_Trasfondos.md y actualizado Estado_Documentos.md.
+Estado: Completado
+Pendiente: Continuar con aprobaciones o propuestas aparte cuando el usuario indique.
+
+[2026-12-12 03:04] - Aprobación y Traslado a Manual Core: Cap03 Sistema de Tiradas
+Archivo: Manual Core/01_Libro_del_Jugador/03_Sistema_de_Tiradas.md, Reporte/Estado_Documentos.md
+Acción: Trasladado Capítulo 3 (Sistema de Tiradas) a Manual Core/01_Libro_del_Jugador/03_Sistema_de_Tiradas.md y actualizado Estado_Documentos.md.
+Estado: Completado
+Pendiente: Continuar con aprobaciones o lanzar revisiones del bloque que indique el usuario.
+
+[2026-12-12 03:05] - Aprobación y Aplicación en Manual Core: Glosario de Trasfondos
+Archivo: Manual Core/01_Libro_del_Jugador/00_Glosario.md, Reporte/Estado_Documentos.md
+Acción: Aplicada PROPUESTA_Glosario_Trasfondos.md en 00_Glosario.md y actualizado Estado_Documentos.md.
+Estado: Completado
+Pendiente: Continuar con aprobaciones o revisiones del bloque que indique el usuario.
+
+[2026-12-12 03:06] - Aprobación y Traslado a Manual Core: Catálogo de Trasfondos
+Archivo: Manual Core/01_Libro_del_Jugador/02b_Catalogo_Trasfondos.md, Reporte/Estado_Documentos.md
+Acción: Trasladado Catálogo de Trasfondos a Manual Core/01_Libro_del_Jugador/02b_Catalogo_Trasfondos.md y actualizado Estado_Documentos.md.
+Estado: Completado
+Pendiente: Continuar con aprobaciones o revisiones cuando el usuario indique.
+
+[2026-12-12 03:12] - Registro de Nueva Propuesta: Peligros Específicos de Breemont
+Archivo: Propuesta/NEW_Maestro_Peligros_Especificos_Breemont.md, Reporte/Estado_Documentos.md
+Acción: Registrada la propuesta de Dungy para el Libro del Maestro de Calabozo (vinculando los peligros canónicos de Breemont a 06_Peligros_y_Estados.md) en Estado_Documentos.md con [ESTADO: EN ESPERA].
+Estado: En espera de lectura/revisión del usuario (o pase a Jugy y Shespy).
+Pendiente: Revisión del usuario o invocación a Jugy/Shespy cuando indique.
+
+[2026-12-12 03:14] - Aprobación y Traslado a Manual Core: Cap07 Experiencia y Progresión
+Archivo: Manual Core/01_Libro_del_Jugador/07_Experiencia_y_Progresion.md, Reporte/Estado_Documentos.md
+Acción: Trasladado Capítulo 7 (Experiencia y Progresión) a Manual Core/01_Libro_del_Jugador/07_Experiencia_y_Progresion.md y actualizado Estado_Documentos.md.
+Estado: Completado
+Pendiente: Continuar con aprobaciones o respaldo en Git cuando el usuario indique.
+
+[2026-12-12 03:15] - Aprobación y Traslado a Manual Core: Maestro Cap01 (Nivel de Desafío)
+Archivo: Manual Core/02_Libro_del_Maestro_de_Calabozo/01_Nivel_de_Desafio.md, Reporte/Estado_Documentos.md
+Acción: Trasladado primer capítulo oficial del Libro del Maestro de Calabozo a Manual Core/02_Libro_del_Maestro_de_Calabozo/ y actualizado Estado_Documentos.md.
+Estado: Completado
+Pendiente: Continuar con aprobaciones o respaldo en Git.
+
+[2026-12-12 03:17] - Aprobación y Traslado a Manual Core: Maestro Cap02 y Cap03
+Archivo: Manual Core/02_Libro_del_Maestro_de_Calabozo/02_Ritmo_y_Criterio.md, 03_Creacion_de_Trasfondos.md, Reporte/Estado_Documentos.md
+Acción: Trasladados los capítulos 2 y 3 del Libro del Maestro de Calabozo a Manual Core/ y actualizado Estado_Documentos.md.
+Estado: Completado
+Pendiente: Continuar con aprobaciones o respaldo en Git cuando indique el usuario.
+
+[2026-12-12 03:18] - Aprobación y Traslado a Manual Core: Mapa Regional de Occidente
+Archivo: Manual Core/04_Libro_de_Campana/Cartografia_Mapa_Occidente_Abismo_de_Niebla.md, Reporte/Estado_Documentos.md
+Acción: Trasladado el primer mapa regional oficial a Manual Core/04_Libro_de_Campana/ y actualizado Estado_Documentos.md.
+Estado: Completado
+Pendiente: Hacer push de respaldo en Git o continuar con las propuestas restantes.
+
+[2026-12-12 03:19] - Aprobación Cap04 + Creación de Propuestas Aparte (Dungy y Jugy)
+Archivo: Manual Core/01_Libro_del_Jugador/04_Turnos_y_Acciones.md, Propuesta/PROPUESTA_Cap04_Tabla_Acciones_y_Reacciones.md, Propuesta/PROPUESTA_Cap04_Playtest_y_Ajustes_Equilibrio.md, Reporte/Estado_Documentos.md
+Acción: Trasladado Cap04 base a Manual Core/ y separadas en Propuesta/ las expansiones de Dungy (tabla 0/1/2/3 + 6 Reacciones) y Jugy (playtest Turno 1 y Defensa Pasiva).
+Estado: Completado
+Pendiente: Revisión/aprobación de las nuevas propuestas y respaldo en Git.
+
+- **2026-12-12 — Integración de `Glosario (Turnos y Acciones)` y `05_Combate.md` + delegación Cap05:**
+  - Aplicados 4 términos en `Manual Core/01_Libro_del_Jugador/00_Glosario.md` y trasladado `Manual Core/01_Libro_del_Jugador/05_Combate.md`.
+  - Eliminados los borradores aprobados de `Propuesta/`.
+  - Orquestados en paralelo **Dungy** (`PROPUESTA_Cap05_Combate_CaC_Reacciones_y_Dano.md`) y **Jugy** (`PROPUESTA_Cap05_Playtest_Balance_Combate.md`), ambos registrados en `Reporte/Estado_Documentos.md` (`[ESTADO: EN ESPERA]`).
+
+- **2026-12-12 — Bloque 3: Mística completado (Lorena + Dungy + Davinci + Shespy):**
+  - **Lorena** adaptó al canon oficial los 4 archivos `NEW_Mistica_*.md` (Fosas de Ma'karr, Noth, Káiser, mitos *Cargo Cult* pre-Burbuja y regiones actuales).
+  - **Dungy** diseñó las reglas `2d6` completas de *Criotumba*, *Velo de Memoria*, *Revivir* y *Hogar y Hogar* en `NEW_Mistica_Hechizos_Secretos_y_Prohibidos.md`.
+  - **Davinci** creó la guía visual aparte `Propuesta/NEW_Arte_Guia_Visual_Mistica_Entidades_Iconicas.md` (15 fichas con paletas hex y prompts EN/ES).
+  - **Shespy** pulió estilo y ortografía RAE en los 4 archivos `NEW_Mistica_*.md`. Todos conservan `[ESTADO: EN ESPERA]` para aprobación del usuario.
+
+- **2026-12-12 — Adaptación oficial de Bestiario (`NEW_Bestiario_Subsuelo_El_Comodrilo.md`):**
+  - **Dungy** convirtió la ficha de *El Comodrilo (Crocodylus Flex)* al formato oficial `2d6`/`ND`/`3` Acciones (`VIT 45`, `AGU 45`, `DC 4`, Armadura Natural `2`, Mordisco de Resortes `DÑ 6 Letal` + Sangrado fijo `2 VIT/turno`, El Descanso Eterno `2` Acciones + `ND 18` escape), estableciendo la plantilla base para `03_Bestiario/`. Actualizado `Reporte/Estado_Documentos.md`.
+
+- **2026-12-12 — Adaptación oficial de Bestiario (`NEW_Bestiario_Subsuelo_Mugre_Viviente.md`):**
+  - **Dungy** adaptó *El Tapón* (Nivel 3), *Cardumen de Neones Ciegos* (Nivel 1 — Enjambre) y *La Tortuga de Guerra* (Nivel 4 — Tanque, Armadura Natural `5`) a la plantilla oficial `2d6`/`ND`/`3` Acciones. Actualizado `Reporte/Estado_Documentos.md`.
+
+- **2026-12-12 — Revisión completa de `NEW_Maestro_Peligros_Especificos_Breemont.md` (Jugy + Lorena + Shespy):**
+  - **Jugy** añadió la Sección 8 con auditoría matemática `2d6` (Plaga de Cristal, Puerta de Hierro/Zumbido 20 Hz, Óxido Viviente y respuestas a las 2 preguntas abiertas de Calor Extremo y Pared Blanca).
+  - **Lorena** validó la fidelidad al *Libro de Campaña* (añadiendo 2 notas del Año 1000 en Apolonia y la Cura de Oro en Vulcania).
+  - **Shespy** completó la auditoría normativa/terminológica RAE contra `06_Peligros_y_Estados.md` y `02_Trasfondos.md`. Actualizado `Reporte/Estado_Documentos.md` (`[ESTADO: EN ESPERA]` intacto).
+
+- **2026-12-12 — Aprobación separada de `Peligro_Plaga_de_Cristal.md`:**
+  - Por indicación directa del usuario, se dividió y aprobó la Sección 1 en `Manual Core/02_Libro_del_Maestro_de_Calabozo/Peligro_Plaga_de_Cristal.md`, dejando los otros 5 peligros en `Propuesta/NEW_Maestro_Peligros_Especificos_Breemont.md` (`[ESTADO: EN ESPERA]`).
+
+- **2026-12-12 — Revisión 2 estilo Nimble (`PROPUESTA_Cap04_Playtest_y_Ajustes_Equilibrio.md`):**
+  - **Jugy** re-evaluó `Cap04` con las 5 reglas estilo Nimble fijadas por el usuario (iniciativa de grupo por Acciones en Turno 1, recarga al fin de turno, enemigos preprogramados, Intercepción y Oportunidad = `1` Acción). Detectó desajuste de los cortes `≤ 9 / 10–19 / ≥ 20` sobre `2d6` (`97,22 %` en 2 Acciones y `0 %` en 3 para `PJ` estándar `+7`) y propuso alternativa calibrada `≤ 11 / 12–16 / ≥ 17`. Actualizado `Reporte/Estado_Documentos.md`.
+
+- **2026-12-12 — Playtest en cursiva de `PROPUESTA_Cap05_Combate_CaC_Reacciones_y_Dano.md` (Jugy):**
+  - **Jugy** integró anotaciones en cursiva debajo de cada sección (§1–§5) sin alterar el texto de Dungy, alineadas con el combate estilo Nimble. Alertas principales: dominio de *Bloqueo con Escudo* sobre *Esquiva* (`INI +3` obsoleto), tanque invulnerable con Armadura `4` + Escudo `3` (`7` pasivo / `10` al bloquear) y desventaja de `FUE` sin incentivo frente a `TEC`/`PER`. Actualizado `Reporte/Estado_Documentos.md`.

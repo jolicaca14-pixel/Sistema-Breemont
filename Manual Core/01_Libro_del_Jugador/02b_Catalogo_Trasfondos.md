@@ -1,9 +1,3 @@
-TITULO: [TIPO: NEW]_Jugador_Catalogo_Trasfondos.md
-CLASIFICACIÓN: [clasificacion: SISTEMAS_MECANICAS]
-DESTINO_CORE: Manual Core/01_Libro_del_Jugador/02b_Catalogo_Trasfondos.md
-AUTOR: Dungy / Lorena (siguiendo protocolo_creacion_trasfondos.md)
-
-CONTENIDO DEL DOCUMENTO:
 # Catálogo de Trasfondos de MBP: Breemont
 
 > Todos los trasfondos de este catálogo están calculados bajo el protocolo oficial (`Coste en PG = Valor × Frecuencia × Importancia`, redondeado hacia abajo) y subclasificados en **Físicas**, **Sociales** y **Psíquicas**.
@@ -73,6 +67,12 @@ CONTENIDO DEL DOCUMENTO:
 - **Consumo de `AGU`:** Ninguno.
 - **Desglose de cálculo:** Coste oficial fijado en **`1 PG` por nivel**.
 
+### Cortés (Ventaja) — `2 PG`
+- **Tipo:** Trasfondo Pasivo (Ventaja Social).
+- **Efecto:** Otorga **`+2` a `Presencia (PRE)`** al tratar con invitados.
+- **Consumo de `AGU`:** Ninguno.
+- **Desglose de cálculo:** Coste oficial fijado en **`2 PG`** *(equivalente a Valor `+2` × Frecuencia `0.7` × Importancia `2` = `2.8 → 2 PG`)*.
+
 ### Gremio (Ventaja) — `4 PG`
 - **Tipo:** Trasfondo Pasivo (Ventaja Social).
 - **Efecto:** El personaje pertenece a una cofradía, gremio o grupo laboral relevante. Funciona como `Rango social` y `Contactos` de **nivel `2`** exclusivamente en asuntos vinculados a dicho grupo.
@@ -118,12 +118,6 @@ CONTENIDO DEL DOCUMENTO:
 - **Consumo de `AGU`:** Ninguno.
 - **Desglose de cálculo:** Coste oficial fijado en **`5 PG` por nivel**.
 
-### Cortés (Ventaja) — `2 PG`
-- **Tipo:** Trasfondo Pasivo (Ventaja Social).
-- **Efecto:** Otorga **`+2` a `Presencia (PRE)`** al tratar con invitados.
-- **Consumo de `AGU`:** Ninguno.
-- **Desglose de cálculo:** Coste oficial fijado en **`2 PG`** *(equivalente a Valor `+2` × Frecuencia `0.7` × Importancia `2` = `2.8 → 2 PG`)*.
-
 ---
 
 ## 3. Ventajas y Desventajas Psíquicas
@@ -133,15 +127,3 @@ CONTENIDO DEL DOCUMENTO:
 - **Efecto:** Otorga **`+2` a `Voluntad (VOL)`** cuando el personaje sigue una causa.
 - **Consumo de `AGU`:** Ninguno.
 - **Desglose de cálculo:** Coste oficial fijado en **`2 PG`** *(equivalente a Valor `+2` × Frecuencia `0.7` × Importancia `2` = `2.8 → 2 PG`)*.
-
----
-
-OTROS DEPARTAMENTOS:
-- **[SUGERIDA] Dungy (Sistemas y Mecánicas):** Validar cada nuevo trasfondo añadido contra el presupuesto inicial de `30 PG`.
-- **[SUGERIDA] Shespy (Edición y Estilo):** Revisión final antes de promover a `Manual Core/`.
-
-OBSERVACIONES TÉCNICAS:
-- Catálogo vivo de trasfondos creados con `trabajadores/manuales/protocolo_creacion_trasfondos.md`.
-- Subclasificado en **Físicas**, **Sociales** y **Psíquicas** por indicación del usuario.
-
-[ESTADO: EN ESPERA]

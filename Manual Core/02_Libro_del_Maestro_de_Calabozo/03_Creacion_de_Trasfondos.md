@@ -1,14 +1,8 @@
-TITULO: [TIPO: NEW]_Maestro_Cap03_Creacion_de_Trasfondos.md
-CLASIFICACIÓN: [clasificacion: SISTEMAS_MECANICAS]
-DESTINO_CORE: Manual Core/02_Libro_del_Maestro_de_Calabozo/03_Creacion_de_Trasfondos.md
-AUTOR: Dungy (reglas aportadas por el usuario)
-
-CONTENIDO DEL DOCUMENTO:
 # Capítulo 3: Creación de Nuevos Trasfondos
 
 Este sistema permite al **Maestro de Calabozo** diseñar prácticamente cualquier elemento equilibrado para **MBP: Breemont**: desde ventajas, desventajas o nuevas habilidades hasta armas, hechizos, mejoras de vehículos o poderes singulares, respondiendo **9 puntos clave**.
 
-## Los 9 Puntos de Diseño *(completos)*
+## Los 9 Puntos de Diseño
 
 ### 1. ¿Qué quiero crear?
 Define con total claridad el concepto del trasfondo: si se trata de una **ventaja**, una **desventaja**, una **facultad sobrenatural** o una **nueva habilidad**.
@@ -140,15 +134,3 @@ Al trasfondo se le pueden añadir modificadores especiales sumando (o restando) 
   - *Ejemplo de profesión:* **Mercenario** (`Luchar +3 [3 PG]`, `Atletismo +3 [3 PG]`, `Coraje +3 [3 PG]`, `Puntería +3 [3 PG]`) = **`12 PG`**.
   - *Ejemplo mixto (con negativo):* **Erudito Sombrío** (`Magia +1 [5 PG]`, `PRE -1 [-5 PG]`, `Ocultismo +3 [3 PG]`, `Hechicería +3 [3 PG]`) = **`6 PG`**.
 - **Trasfondos con Requisitos:** Se pueden exigir trasfondos previos o niveles mínimos de habilidad para desbloquear trasfondos avanzados, creando árboles de progresión *(ej.: acceder a un rango de la Inquisición de Olimpia o a una orden arcana tras cumplir un nivel mínimo de `Ocultismo` o una profesión previa)*.
-
----
-
-OTROS DEPARTAMENTOS:
-- **[SUGERIDA] Dungy (Sistemas y Mecánicas):** Validar ejemplos de trasfondos pasivos y poderes de Breemont creados con estas 8 reglas.
-- **[SUGERIDA] Shespy (Edición y Estilo):** Revisión final antes de promover a `Manual Core/`.
-
-OBSERVACIONES TÉCNICAS:
-- Capítulo 3 del **Libro del Maestro de Calabozo** (`Manual Core/02_Libro_del_Maestro_de_Calabozo/03_Creacion_de_Trasfondos.md`).
-- Adaptado íntegramente a *MBP: Breemont* (`AGI`, `PRE`, `TEC`, `VOL`, `AGU`, `VIT`, `PDE`, `Maestro de Calabozo`); las 8 preguntas quedaron completas.
-
-[ESTADO: EN ESPERA]

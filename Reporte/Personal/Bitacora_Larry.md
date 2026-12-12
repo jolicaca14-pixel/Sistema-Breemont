@@ -126,3 +126,75 @@ Archivo: Manual Core/04_Libro_de_Campana/Declaracion_de_Breemont.md
 Acción: Movido NEW_Lore_Declaracion_de_Breemont.md desde Propuesta/ a Manual Core/04_Libro_de_Campana/Declaracion_de_Breemont.md tras aprobación del usuario en comentarios.
 Estado: Completado
 Pendiente: Ninguno
+
+[2026-12-12 03:00] - Traslado a Manual Core: Capítulo 2 (Trasfondos)
+Archivo: Manual Core/01_Libro_del_Jugador/02_Trasfondos.md
+Acción: Movido NEW_Jugador_Cap02_Trasfondos.md desde Propuesta/ a Manual Core/01_Libro_del_Jugador/02_Trasfondos.md tras aprobación del usuario en comentarios.
+Estado: Completado
+Pendiente: Ninguno
+
+[2026-12-12 03:04] - Traslado a Manual Core: Capítulo 3 (Sistema de Tiradas)
+Archivo: Manual Core/01_Libro_del_Jugador/03_Sistema_de_Tiradas.md
+Acción: Movido NEW_Jugador_Cap03_Sistema_de_Tiradas.md desde Propuesta/ a Manual Core/01_Libro_del_Jugador/03_Sistema_de_Tiradas.md tras aprobación del usuario en comentarios.
+Estado: Completado
+Pendiente: Ninguno
+
+[2026-12-12 03:05] - Aplicación de PROPUESTA en Manual Core: Glosario de Trasfondos
+Archivo: Manual Core/01_Libro_del_Jugador/00_Glosario.md
+Acción: Intercaladas alfabéticamente las 10 entradas de PROPUESTA_Glosario_Trasfondos.md en 00_Glosario.md (y normalizado título a Breemont), retirado el borrador de Propuesta/.
+Estado: Completado
+Pendiente: Ninguno
+
+[2026-12-12 03:06] - Traslado a Manual Core: Catálogo de Trasfondos
+Archivo: Manual Core/01_Libro_del_Jugador/02b_Catalogo_Trasfondos.md
+Acción: Movido NEW_Jugador_Catalogo_Trasfondos.md desde Propuesta/ a Manual Core/01_Libro_del_Jugador/02b_Catalogo_Trasfondos.md tras aprobación del usuario en comentarios.
+Estado: Completado
+Pendiente: Ninguno
+
+[2026-12-12 03:07] - Traslado a Manual Core: Capítulo 6 (Peligros y Estados)
+Archivo: Manual Core/01_Libro_del_Jugador/06_Peligros_y_Estados.md
+Acción: Movido NEW_Jugador_Cap06_Peligros_y_Estados.md desde Propuesta/ a Manual Core/01_Libro_del_Jugador/06_Peligros_y_Estados.md tras aprobación del usuario en comentarios.
+Estado: Completado
+Pendiente: Ninguno
+
+[2026-12-12 03:14] - Traslado a Manual Core: Capítulo 7 (Experiencia y Progresión)
+Archivo: Manual Core/01_Libro_del_Jugador/07_Experiencia_y_Progresion.md
+Acción: Movido NEW_Jugador_Cap07_Experiencia_y_Progresion.md desde Propuesta/ a Manual Core/01_Libro_del_Jugador/07_Experiencia_y_Progresion.md tras aprobación del usuario en comentarios.
+Estado: Completado
+Pendiente: Ninguno
+
+[2026-12-12 03:15] - Traslado a Manual Core: Maestro Cap01 (Nivel de Desafío)
+Archivo: Manual Core/02_Libro_del_Maestro_de_Calabozo/01_Nivel_de_Desafio.md
+Acción: Movido NEW_Maestro_Cap01_Nivel_de_Desafio.md desde Propuesta/ a Manual Core/02_Libro_del_Maestro_de_Calabozo/01_Nivel_de_Desafio.md tras aprobación del usuario en comentarios.
+Estado: Completado
+Pendiente: Ninguno
+
+[2026-12-12 03:17] - Traslado a Manual Core: Maestro Cap02 y Cap03
+Archivo: Manual Core/02_Libro_del_Maestro_de_Calabozo/02_Ritmo_y_Criterio.md, Manual Core/02_Libro_del_Maestro_de_Calabozo/03_Creacion_de_Trasfondos.md
+Acción: Movidos Maestro Cap02 y Cap03 desde Propuesta/ a Manual Core/02_Libro_del_Maestro_de_Calabozo/ tras aprobación del usuario en comentarios.
+Estado: Completado
+Pendiente: Ninguno
+
+[2026-12-12 03:18] - Traslado a Manual Core: Mapa Regional de Occidente
+Archivo: Manual Core/04_Libro_de_Campana/Cartografia_Mapa_Occidente_Abismo_de_Niebla.md
+Acción: Movido NEW_Cartografia_Mapa_Occidente_Abismo_de_Niebla.md desde Propuesta/ a Manual Core/04_Libro_de_Campana/ tras aprobación del usuario en comentarios.
+Estado: Completado
+Pendiente: Ninguno
+
+[2026-12-12 03:19] - Traslado a Manual Core: Cap04 Turnos y Acciones + 2 Propuestas Aparte
+Archivo: Manual Core/01_Libro_del_Jugador/04_Turnos_y_Acciones.md, Propuesta/PROPUESTA_Cap04_Tabla_Acciones_y_Reacciones.md, Propuesta/PROPUESTA_Cap04_Playtest_y_Ajustes_Equilibrio.md
+Acción: Movido Cap04 a Manual Core/01_Libro_del_Jugador/ tras aprobación del usuario y creadas las 2 propuestas independientes de Dungy y Jugy en Propuesta/.
+Estado: Completado
+Pendiente: Ninguno
+
+- **2026-12-12 — Aprobación e integración (`00_Glosario.md` [Turnos y Acciones] + `05_Combate.md`):**
+  - Intercaladas 4 entradas (`Acciones`, `Iniciativa`, `Movimiento`, `Reacción`) en `Manual Core/01_Libro_del_Jugador/00_Glosario.md`.
+  - Trasladado `NEW_Jugador_Cap05_Combate.md` a `Manual Core/01_Libro_del_Jugador/05_Combate.md`.
+  - Eliminados ambos borradores de `Propuesta/` y registradas en `Estado_Documentos.md` las 2 nuevas propuestas derivadas (`PROPUESTA_Cap05_Combate_CaC_Reacciones_y_Dano.md` de Dungy y `PROPUESTA_Cap05_Playtest_Balance_Combate.md` de Jugy).
+
+- **2026-12-12 — Registro Bloque 3 (Mística):**
+  - Actualizadas en `Estado_Documentos.md` las 4 propuestas `NEW_Mistica_*.md` (revisiones de Lorena, Dungy y Shespy completadas) y registrada `Propuesta/NEW_Arte_Guia_Visual_Mistica_Entidades_Iconicas.md` (Davinci). Cerradas las 3 solicitudes de Mística en Tabla 2.
+
+- **2026-12-12 — Separación y aprobación de `Peligro_Plaga_de_Cristal.md`:**
+  - Extraída la Sección 1 (*La Plaga de Cristal*) de `Propuesta/NEW_Maestro_Peligros_Especificos_Breemont.md` y trasladada como documento aprobado independiente a `Manual Core/02_Libro_del_Maestro_de_Calabozo/Peligro_Plaga_de_Cristal.md`.
+  - Actualizada la referencia cruzada en `NEW_Maestro_Peligros_Especificos_Breemont.md` (quedan los 5 peligros restantes en espera) y actualizado `Reporte/Estado_Documentos.md`.

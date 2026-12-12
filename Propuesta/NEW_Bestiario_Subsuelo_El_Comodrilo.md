@@ -17,23 +17,42 @@ CONTENIDO DEL DOCUMENTO:
 
 ---
 
-## Estadísticas de Juego *(Pendiente adaptación fina al sistema `2d6`/`ND` por Dungy)*
-- **Nivel:** 4 *(Peligroso, requiere un grupo coordinado)*
-- **PV (Puntos de Vida):** 45 *(Denso y difícil de matar; absorbe golpes)*
-- **Defensa:** 12 *(Objeto grande, pero su piel rebota impactos)*
-- **Movimiento:** Lento en tierra, Rápido en agua.
+## Ficha de Combate (Estándar MBP: Breemont)
 
-### Ataques y Acciones
-- **Mordisco de Resortes:** `+5` al Ataque | **Daño:** `2d6` (Perforante/Corte).
-  - *Efecto:* Si acierta con Crítico o supera la Defensa por `3+`, un resorte se clava en la carne y el objetivo sufre **Sangrado** (`1d4` daño por turno hasta ser curado).
-- **El Descanso Eterno (Ataque Especial):** El Comodrilo se abalanza para aplastar y envolver a una víctima usando su cuerpo flexible de colchón.
-  - *Mecánica:* Acción Enfrentada de **Fuerza vs. Agilidad/Fuerza**. Si gana el Comodrilo, el objetivo queda **Atrapado (Grappled)**.
-  - *Consecuencia:* Mientras esté atrapado, el objetivo **no puede respirar** *(Reglas de Asfixia)* y recibe `1d8` de daño contundente automático al inicio de cada turno por la presión. Escapar requiere una **Acción Principal** (`FUE CD 14`).
+### Perfil Base
+| Campo | Valor | Notas de Sistema |
+| :--- | :--- | :--- |
+| **Nivel de Amenaza** | **Nivel 4 — Depredador Apex** | **Nivel de Desafío calculado:** `7` *(fórmula del Maestro: `(11 + 6 + 7 + 45 + 4) / 10`; recomendado para `3–4` PJ de nivel `3–4`)* |
+| **Atributos** | `FUE 9` · `AGI 4` · `CON 9` · `PER 5` · `VOL 6` | `INT 2` (instinto depredador); `PER 5` por sensibilidad a vibraciones en el agua |
+| **Vitalidad (`VIT`)** | **`45`** | Fórmula oficial `CON 9 × 5` (daño `Letal`) |
+| **Aguante (`AGU`)** | **`45`** | Fórmula oficial `(VOL 6 + CON 9) × 3` (daño `No Letal`; `< 15 AGU` = `-3` a tiradas; `0 AGU` = K.O.) |
+| **Defensa Contundente (`DC`)** | **`4`** | Fórmula oficial `CON 9 / 2` (hacia abajo); aplica a todo daño `No Letal` |
+| **Armadura Natural** | **`2`** | Piel acolchada de tela sintética dura y mugre (reduce daño `Letal` y `No Letal`) |
+| **Iniciativa** | **`7`** | `PER 5 + Alerta 2` *(o `2d6 + 7` si la mesa usa Iniciativa tirada)* |
+| **Acciones** | **`3` por ciclo** | Recarga al final de su turno; las no usadas quedan para Reacciones |
+| **Defensa Activa (Esquiva)** | **`2d6 + 7`** | `AGI 4 + Pelea 3` (`1` Acción de Reacción; suele priorizar su aguante antes que esquivar) |
+| **Movimiento** | **Tierra:** `4 casillas (4 m)` / Acción · **Agua:** `7 casillas (7 m)` / Acción | Ignora la Desventaja ambiental por combatir nadando |
+
+### Ataques, Acciones y Reacciones
+- **Mordisco de Resortes (`1` Acción | `Letal`):**
+  - **Tirada:** **`2d6 + 11`** (`FUE 9 + Pelea 2`) `VS` Esquiva del objetivo (`AGI + Pelea`). *(Cada ataque repetido en el mismo turno acumula `1` Desventaja.)*
+  - **Daño:** **`DÑ 6` + Éxitos** (`Letal`; ignora `DC`, se descuenta de `VIT` tras restar Armadura/Escudo). *(Crítico `doble 6`: `12 + Éxitos`.)*
+  - **Efecto — Resorte Clavado (Sangrado):** Si logra **Crítico** o **`≥ 2` Éxitos**, un resorte oxidado queda incrustado en la carne y el objetivo sufre **Sangrado (`2` puntos de daño `Letal` a `VIT` al inicio de cada turno)** hasta que alguien gaste **`1` Acción** en extraerlo (`TEC + Medicina` o `FUE + Atletismo` vs. **`ND 15`**) o reciba curación.
+- **El Descanso Eterno (`2` Acciones | `No Letal` — Presa y Asfixia):**
+  - El Comodrilo se abalanza para aplastar y envolver a una víctima adyacente plegando su cuerpo flexible de colchón.
+  - **Tirada:** Enfrentada (`VS`) de **`2d6 + 11`** (`FUE 9 + Pelea 2`) contra **`AGI + Pelea`** o **`FUE + Atletismo`** del objetivo.
+  - **Consecuencia (Estado `Atrapado`):** Si gana el Comodrilo, la víctima queda **Atrapada**:
+    - *Presión:* Recibe **`6` puntos de daño `No Letal` automático** al inicio de cada uno de sus turnos *(mitigable con `DC` y Armadura; va a `AGU`)*.
+    - *Asfixia:* No puede respirar ni realizar acciones que exijan libertad de movimiento. Desde el segundo turno atrapado pierde **`3` puntos adicionales de `AGU` internos** por turno *(ignoran `DC` y Armadura)*. Si su `AGU` llega a `0` (K.O.), la asfixia pasa a restar **`3` puntos de `VIT` por turno** hasta ser liberado.
+    - *Escapar:* Cuesta **`1` Acción** y exige superar **`FUE + Atletismo` vs. `ND 18` (`Complicada`)**. Un aliado externo puede intentar abrir el pliegue con la misma tirada, o forzarlo a soltar a la presa infligiendo **`≥ 8` puntos de daño en un solo golpe** (o cualquier daño de **Fuego**).
+- **Reacciones Típicas (`1` Acción, fuera de turno):**
+  - **Mordisco de Emboscada:** Si una presa entra en alcance cuerpo a cuerpo (`1 casilla`) mientras el Comodrilo está oculto con *Camuflaje de Basura*, ejecuta un **Mordisco de Resortes** con **`1` Ventaja** (`+1d6` blanco).
+  - **Repliegue al Drenaje:** Si recibe daño de **Fuego** o pierde `≥ 10 VIT` de un solo ataque estando a `≤ 4 casillas` del agua, se desplaza su movimiento completo hacia las aguas negras para sumergirse.
 
 ### Habilidades Pasivas
-- **Relleno Absorbente:** Resistencia al daño **Contundente** (Martillos, Mazas) y a las **Caídas**.
-- **Inflamable (Debilidad):** Vulnerabilidad al **Fuego** *(doble daño de Piromancia o antorchas)*. Si se prende fuego, huye al agua inmediatamente.
-- **Camuflaje de Basura:** **Ventaja** en tiradas de Sigilo cuando flota inmóvil en agua sucia (parece basura inofensiva).
+- **Relleno Absorbente:** Resistencia al daño **`No Letal` / Contundente** y a las **caídas** *(reduce a la mitad, redondeando hacia abajo, el daño `No Letal` que supere su `DC 4` + `Armadura Natural 2`, y reduce a la mitad el daño por caídas)*.
+- **Inflamable (Debilidad):** Sufre **doble daño (`×2`)** de **Fuego / Piromancia** *(aplicado antes de restar su Armadura Natural)*. Si prende fuego (fuente de Nivel `5+` o hechizo ígneo), suelta automáticamente cualquier presa de *El Descanso Eterno* y debe usar su siguiente Acción (o Reacción *Repliegue al Drenaje*) para huir al agua.
+- **Camuflaje de Basura:** Obtiene **`1` Ventaja** (`+1d6` blanco) en tiradas de **Sigilo / Emboscada** (`AGI 4 + Sigilo 3 = +7`) cuando flota inmóvil en aguas negras o entre desechos del drenaje.
 
 ---
 
@@ -44,13 +63,14 @@ CONTENIDO DEL DOCUMENTO:
 ---
 
 OTROS DEPARTAMENTOS:
-- **[OBLIGATORIA] Dungy (Sistemas y Mecánicas):** Adaptar estadísticas de referencia (`+5`, `2d6`, `CD 14`, `PV 45`) al formato final de combate (`2d6` blanco/negro, `ND`, 3 Acciones) del `Manual Core/`.
+- **[COMPLETADA] Dungy (Sistemas y Mecánicas):** Estadísticas migradas al estándar oficial `2d6` blanco/negro, `ND`, `3` Acciones, `VIT`/`AGU`/`DC`, Armadura Natural y Nivel de Desafío de `Manual Core/` (2026-12-12); formato listo como plantilla base para `03_Bestiario/`.
+- **[COMPLETADA] Lorena (Lore y Coherencia):** Unificado como Comodrilo gigantesco y único depredador apex del drenaje por decisión directa del usuario (2026-12-12), resolviendo la referencia previa al "Cocodrilo Albino".
 - **[SUGERIDA] Davinci (Arte Conceptual):** Ilustración y hoja de diseño del *Crocodylus Flex* y del mítico *Rey King Size*.
-- **[SUGERIDA] Lorena (Lore y Coherencia):** Armonizar relación entre *El Comodrilo (Crocodylus Flex)* y el *Cocodrilo Albino ("Rey de la Cloaca")* mencionado en `NEW_Geografia_Subsuelo_Aqueronte.md`.
+- **[SUGERIDA] Jugy (Playtesting y Balance):** Validar en mesa la letalidad del *Mordisco de Resortes* (`DÑ 6 Letal` + Sangrado `2`) y la curva de escape de *El Descanso Eterno* (`ND 18` + asfixia `3 AGU/turno`) frente a un grupo de `3–4` PJ de nivel `3–4`.
 
 OBSERVACIONES TÉCNICAS:
-- Primer documento dedicado a `Manual Core/03_Bestiario/` creado en `Propuesta/`.
+- Primer documento dedicado a `Manual Core/03_Bestiario/` creado en `Propuesta/` y primera plantilla oficial de ficha de monstruo calibrada al motor `MBP: Breemont`.
 - Integrado directamente desde el lore y ficha definidos por el usuario; confirmado (2026-12-12) como **Comodrilo gigantesco** y único depredador apex del drenaje (unificado con la referencia previa al "Cocodrilo Albino").
-- **Separado para análisis dedicado de Bestiario** por instrucción del usuario (estadísticas pendientes de revisión mecánica).
+- Revisión mecánica obligatoria de Dungy completada (2026-12-12): eliminados dados ajenos (`1d4`, `1d8`, `2d6` de daño) y términos `d20` (`CD 14`, `PV`, `Acción Principal`); conservada `VIT 45` vía `CON 9 × 5`.
 
 [ESTADO: EN ESPERA]

@@ -17,3 +17,9 @@ Archivo: Propuesta/NEW_Arte_Guia_Visual_Occidente_Abismo_de_Niebla.md
 Acción: Creada guía visual completa de Occidente (El Abismo de Niebla) con paleta cromática (códigos hex), materiales, siluetas e iluminación para entornos/arquitectura (Poseidonia, Eolia, Astillero de las Nubes, Isla de los Perdidos, Faro de Hades, barcos de madera ligera y Marea de Niebla púrpura) y todo el bestiario y fauna local (Esporas de Nube, Medusas de Vapor, Peces Voladores de Madera, Anguilas de Trueno, El Leviatán Globo / Ballenas Dirigibles, Tiburón Sierra Volador, Kraken de Niebla y Los Olvidados). Registradas invocaciones sugeridas a Lorena, Colon y Macos.
 Estado: Creado con [ESTADO: EN ESPERA]
 Pendiente: Replicar esta guía visual completa (entorno + todo el bestiario) para las demás regiones de Breemont cuando Jarvis lo indique.
+
+[2026-12-12 07:30] - Guía Visual de Mística (Entidades y Fenómenos Icónicos)
+Archivo: Propuesta/NEW_Arte_Guia_Visual_Mistica_Entidades_Iconicas.md
+Acción: Creada guía visual completa del Bloque 3 — Mística alineada con Arte_Guia_Visual_Occidente_Abismo_de_Niebla.md y los documentos canonizados por Lorena. Incluye paleta maestra con hex, fichas completas (silueta, paleta hex, materiales, iluminación, detalles Cargo Cult / pesadilla doméstica y prompts EN/ES) para Noth, Las Fosas de Ma'karr, Prisión de Cronos/Faraday/Muralla de Atlas, La Reina de Hielo, La Viuda Eléctrica, Lady Aranea, El Espectro Invernal, La Banshee del Grito Silencioso, Céfiro, El Errante, El Rey de Hierro y la iconografía Cargo Cult de Káiser/San Miguel/Nosferatu.
+Estado: Creado con [ESTADO: EN ESPERA]
+Pendiente: Revisión sugerida de Lorena (coherencia Cargo Cult / spoilers), Macos (maquetación) y Colon (simbología de mapas).

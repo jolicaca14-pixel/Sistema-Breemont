@@ -1,9 +1,3 @@
-TITULO: [TIPO: NEW]_Jugador_Cap02_Trasfondos.md
-CLASIFICACIÓN: [clasificacion: SISTEMAS_MECANICAS]
-DESTINO_CORE: Manual Core/01_Libro_del_Jugador/02_Trasfondos.md
-AUTOR: Dungy (con definición base del usuario; revisión departamental de Dungy, Shespy, Jugy y Lorena)
-
-CONTENIDO DEL DOCUMENTO:
 # Capítulo 2: Trasfondos
 
 ## Definición Base
@@ -167,8 +161,6 @@ Las **Pericias** son habilidades profesionales altamente especializadas que un p
 ---
 
 ## 2. Trasfondos Pasivos
-*(Sección ratificada con respaldo en el Capítulo 3 del Libro del Maestro de Calabozo y las regiones de Breemont.)*
-
 A diferencia de los **Trasfondos Activos**, los **Trasfondos Pasivos** agrupan los rasgos permanentes de origen, posición social, recursos, ventajas innatas, secuelas, desventajas y profesiones previas del personaje.
 
 - **Activación automática según Frecuencia:** No se activan a voluntad del jugador; entran en juego de forma permanente o en las escenas determinadas por su **Frecuencia** *(por ejemplo, una secuela física como `Cojo [-2 PG]` o un estatus social aplica de manera continua `×1`, mientras que un aliado o enemigo declarado interviene cuando su Frecuencia y el **Maestro de Calabozo** lo marquen)*.
@@ -180,7 +172,7 @@ A diferencia de los **Trasfondos Activos**, los **Trasfondos Pasivos** agrupan l
   - *Apolonia:* **Linaje de la Dinastía Lunar / Ley de la Máscara**, **Oído adaptado al Zumbido de 20 Hz**, o **Sospecha de Reflejo** *(desventaja de vigilancia social)*.
   - *Aqueronte:* **Miembro del Consejo de Caparazones** (armadura natural de caparazón) o **Hijo del Fango / Mutante** *(inmunidad a la Plaga de Cristal, visión en la oscuridad o branquias, compensado con desventaja social en la superficie)*.
   - *Páramo:* **Voto del Silencio Eterno** *(disciplina monástica de la Orden del Silencio con restricción verbal continua)*.
-- **Presupuesto inicial y paquetes de Especie/Clase:** Todo `PJ` parte con **`30 PG`** en creación (sin límite fijo de `PG` por Desventajas, bajo criterio del Maestro de Calabozo) y **compra su Especie y su Clase con esos `30 PG`**. Los Trasfondos Compuestos oficiales de Especies y Clases de Breemont quedan `[POR DEFINIR]` para sus respectivos capítulos.
+- **Presupuesto inicial y paquetes de Especie/Clase:** Todo `PJ` parte con **`30 PG`** en creación (sin límite fijo de `PG` por Desventajas, bajo criterio del Maestro de Calabozo) y **compra su Especie y su Clase con esos `30 PG`**.
 
 ---
 
@@ -226,117 +218,3 @@ El coste en **Puntos de Generación (`PG`)** de cualquier trasfondo —sea Pasiv
 | **Excesiva** | **`×30`, `×40` o `×50`** | Facultades extremas (intangibilidad total, inmunidad absoluta al daño físico). |
 
 > **Presupuesto inicial cerrado:** Todo `PJ` inicia con **`30 PG`** (usados también para comprar **Especie** y **Clase**) y puede tomar **Desventajas sin límite fijo** *(sujeto a aprobación del Maestro de Calabozo)*.
-
----
-
-OTROS DEPARTAMENTOS:
-- **[OBLIGATORIA] Dungy (Sistemas y Mecánicas):** Definidas las correcciones normativas frente a `Cap01`/`Cap03`/`Cap05`/`Cap06`/`Cap07`/`Maestro_Cap03`; queda pendiente que el usuario fije el **presupuesto total de `PG` iniciales**, el **tope de Desventajas** y ratifique las **`[PROPUESTA PENDIENTE]`** (nivel `0` en Adquiridas/Talentos y Trasfondos Pasivos).
-- **[OBLIGATORIA] Shespy (Edición y Estilo):** Auditoría editorial completada en este borrador; pendiente confirmación del autor/Lorena sobre grafía `MBP: Breemont` vs. `Breemont` y decisión taxonómica final sobre `1.3 Talentos` vs. `3. Trasfondos de Efecto` antes de promover a `Manual Core/`.
-- **[SUGERIDA] Jugy (Playtesting):** Validar en mesa con presupuesto inicial cerrado el equilibrio entre la base `3` de Habilidades Básicas y la base `5` (**tope `8` en creación**) de Atributos Primarios, así como el límite de Desventajas frente a *min-maxing*.
-- **[SUGERIDA] Lorena (Narrativa y Ambientación):** Alinear con el usuario la grafía de mundo, validar los ejemplos orientativos de Talentos, Pericias y Trasfondos Pasivos por región, y completar futuras fichas geográficas de *Vulcania (Sur)* y *Oeste*.
-
-REVISIÓN DEPARTAMENTAL (`2026-12-03`):
-
-### 1. Revisión de Dungy — Sistemas y Mecánicas (`[OBLIGATORIA]`)
-1. **Suma de Atributo Secundario `PER`:**
-   - **Archivo de referencia contrastado:** `Manual Core/01_Libro_del_Jugador/01_Atributos.md` (`### 2. Atributos Secundarios`, L46–47).
-   - **Sección o línea exacta afectada en `Cap02`:** `## 1. Trasfondos Activos` (`L23` original).
-   - **Propuesta concreta:** Corregido directamente en texto para indicar que la habilidad se suma al **Atributo Primario o al Atributo Secundario `Percepción (PER)`**, ya que `PER = (INT + AGI) - 6` (`base 4`) actúa como atributo base de `Alerta`, `Puntería`, `Disparo` y `Artillería`.
-2. **Reemplazo de `Habilidad (HAB)` por `Técnica (TEC)` y cierre de `[POR DEFINIR]` sobre `PER`:**
-   - **Archivo de referencia contrastado:** `Manual Core/01_Libro_del_Jugador/01_Atributos.md` (`### 1. Atributos Primarios`, L33; `### 2. Atributos Secundarios`, L46) y `Propuesta/NEW_Jugador_Cap05_Combate.md` (`## 1. Ataque a Distancia`, L10–12).
-   - **Sección o línea exacta afectada en `Cap02`:** `### 1.1 Habilidades Básicas`, ítem `1. Alerta` (`L79` original) e ítem `7. Puntería` (`L85` original); `### 1.2 Habilidades Adquiridas`, ítem `9. Disparo` (`L103` original).
-   - **Propuesta concreta:** Eliminado `Habilidad (HAB)` (reemplazado por **`Técnica (TEC)`**) y retirados los marcadores `[POR DEFINIR]` ya resueltos, fijando `PER` como base habitual de `Alerta`, `Puntería` y `Disparo` (más `FUE` al arrojar en `Puntería` y `TEC` en calibración/mecanismos).
-3. **Delimitación `Puntería` vs. `Disparo` y Guía de Combinaciones Frecuentes:**
-   - **Archivo de referencia contrastado:** `Propuesta/NEW_Jugador_Cap05_Combate.md` (L11–13, L16, L20, L25, L27) y `Propuesta/NEW_Jugador_Cap06_Peligros_y_Estados.md` (L28).
-   - **Sección o línea exacta afectada en `Cap02`:** `#### Lista Básica de Combinaciones Frecuentes` (`L31–69` original, esp. `L40`, `L43`, `L45–46`, `L49`) y `### 1.1 Habilidades Básicas`, ítem `7. Puntería` (`L85` original).
-   - **Propuesta concreta:** Retirada `"pistolas cortas"` de `Puntería` (reasignadas a `Disparo` por usar gatillo) e incorporados **arcos y flechas**; añadidas las combinaciones oficiales omitidas (`PER + Artillería`, `PER + Luchar`, `PER + Mano Torpe`, `TEC + Pelea`, `CON + Atletismo` ante toxinas/peligros, `VOL + Coraje` en defensa mental) y aclarada la condición de `+3` Iniciativa en `AGI + Alerta` para esquivar proyectiles.
-4. **Fórmula oficial de tirada, fallos automáticos, consumo de `AGU` y costes en `PX`:**
-   - **Archivo de referencia contrastado:** `Manual Core/01_Libro_del_Jugador/01_Atributos.md` (L15–16), `Propuesta/NEW_Jugador_Cap03_Sistema_de_Tiradas.md` (L12), `Propuesta/NEW_Jugador_Cap06_Peligros_y_Estados.md` (L46), `Propuesta/NEW_Jugador_Cap07_Experiencia_y_Progresion.md` (L39–41) y `Propuesta/NEW_Maestro_Cap03_Creacion_de_Trasfondos.md` (L58–60, L97–100, L136).
-   - **Sección o línea exacta afectada en `Cap02`:** `### Reglas de Uso y Coste` (`L28–29` original), `## 3. Trasfondos de Efecto` (`L152–155` original) y `OBSERVACIONES TÉCNICAS` (`L187` original).
-   - **Propuesta concreta:** Explicitada la fórmula **`Atributo + Habilidad + 2d6 >= ND`**, los fallos automáticos de Atributo `1` (`ND >= 12`) y `2` (`ND >= 18`), el consumo de **`AGU`** (`= Atributo` en habilidades agotadoras; `= Coste en PG` en poderes/técnicas agotadoras) y `PX = PG` para nuevos poderes autorizados; retirado `"costos de puntos/experiencia"` de `[POR DEFINIR]` en `OBSERVACIONES TÉCNICAS`. *Ejemplo numérico:* un `PJ` con `VOL 6` que activa un conjuro de `4 PG` gasta `4 AGU`; si fuerza `Atletismo` con `CON 5`, gasta `5 AGU` (o menos con uso moderado).
-5. **Fórmula oficial y tablas de `PG` en creación (eliminación de `×0.2`):**
-   - **Archivo de referencia contrastado:** `Propuesta/NEW_Maestro_Cap03_Creacion_de_Trasfondos.md` (L26–53, L64, L67, L97–100), `trabajadores/manuales/protocolo_creacion_trasfondos.md` (L46–56) y `Manual Core/01_Libro_del_Jugador/01_Atributos.md` (L7).
-   - **Sección o línea exacta afectada en `Cap02`:** `## 4. Coste de los Trasfondos en Creación (PG)` (`L159–173` original).
-   - **Propuesta concreta:** Reemplazada la tabla híbrida errónea por la fórmula **`Coste en PG = Valor × Frecuencia × Importancia`** *(redondeo hacia abajo)*, las tablas separadas de **Frecuencia** (`×1, ×0.7, ×0.5, ×0.3, ×0.25, ×0.1`) e **Importancia** (`×1` a `×50`), la regla de **Desventajas** (`-PG`) y el gasto de `AGU`. *Ejemplo numérico:* `Sable Víbora (como conjuro)` = `Valor 13 × Frecuencia 0.25 × Importancia 1 = 3.25 → 3 PG` (y `3 AGU` al lanzarlo); `Soberbio` = `-2 × 1 × 3 = -6 PG` (otorga `+6 PG`).
-6. **Propuestas `[PROPUESTA PENDIENTE]` para nivel `0`, Trasfondos Pasivos y `Pericias`:**
-   - **Archivo de referencia contrastado:** `Propuesta/NEW_Jugador_Cap03_Sistema_de_Tiradas.md` (L60, L62), `Propuesta/NEW_Maestro_Cap02_Ritmo_y_Criterio.md` (L11), `Propuesta/NEW_Maestro_Cap03_Creacion_de_Trasfondos.md` (L57, L64, L67, L103–142) y `Manual Core/01_Libro_del_Jugador/01_Atributos.md` (L11, L21).
-   - **Sección o línea exacta afectada en `Cap02`:** `Regla de nivel 0` (`L70` original), `### 1.4 Pericias` (`L140` original), `## 2. Trasfondos Pasivos` (`L145–149` original) y `OTROS DEPARTAMENTOS` (`L179` original).
-   - **Propuesta concreta:** Formulada como `[PROPUESTA PENDIENTE]` la tirada **`Atributo + 0 + 2d6`** en Habilidades Adquiridas (promedio `5 + 0 + 7 = 12`, `Fácil`) y opciones `A/B` para Talentos en `0`; redactada la base de **Trasfondos Pasivos** (activación por Frecuencia, Ventajas/Desventajas y Compuestos como `Mercenario = 12 PG`) manteniendo pendiente el presupuesto inicial de `PG` y tope de Desventajas; aclarado en `Pericias` que `Inteligencia 10` es en partida (`tope 8` en creación), que ni un Crítico (`doble 6`) evita el fallo automático, y corregido `tope 10` → **`tope 8 en creación`** en `OTROS DEPARTAMENTOS`.
-
-### 2. Revisión de Shespy — Edición y Estilo (`[OBLIGATORIA]`)
-1. **Coherencia terminológica (`Habilidad (HAB)` y `[POR DEFINIR]` obsoletos):**
-   - **Archivo de referencia contrastado:** `Manual Core/01_Libro_del_Jugador/01_Atributos.md` (`### 1. Atributos Primarios`, L33; `### 2. Atributos Secundarios`, L46).
-   - **Sección o línea exacta afectada en `Cap02`:** `### 1.1 Habilidades Básicas` (`L79`, `L85` originales) y `### 1.2 Habilidades Adquiridas` (`L103` original).
-   - **Propuesta concreta (Original vs. Corregido):** *Original:* `Cruce exacto con Percepción (PER) y Habilidad (HAB) [POR DEFINIR].` → *Corregido:* explícita asignación a **`Percepción (PER)`**, **`Fuerza (FUE)`** o **`Técnica (TEC)`** según corresponda. *Justificación:* Elimina un acrónimo extinto (`HAB`) y tres etiquetas obsoletas que contradecían el Capítulo 1 aprobado.
-2. **Claridad conceptual en suma de Atributo y `Reglas de Uso y Coste`:**
-   - **Archivo de referencia contrastado:** `Manual Core/01_Libro_del_Jugador/01_Atributos.md` (L46) y `Propuesta/NEW_Jugador_Cap03_Sistema_de_Tiradas.md` (L12).
-   - **Sección o línea exacta afectada en `Cap02`:** `## 1. Trasfondos Activos` (`L23`, `L28–29` originales).
-   - **Propuesta concreta (Original vs. Corregido):** *Original:* `se suma al Atributo Primario correspondiente.` → *Corregido:* `se suma al Atributo correspondiente (Atributo Primario o el Atributo Secundario Percepción (PER), según la acción).` *Justificación:* Evita que el jugador excluya por lectura literal a `PER` de las tiradas de habilidad.
-3. **Ortografía y unificación tipográfica RAE (`Mano Torpe` y `Regla de la X`):**
-   - **Archivo de referencia contrastado:** `Propuesta/NEW_Jugador_Cap05_Combate.md` (L20) y `Propuesta/NEW_Jugador_Cap02_Trasfondos.md` (L25, L43, L107, L110, L121 originales).
-   - **Sección o línea exacta afectada en `Cap02`:** `## 1.` (`L25`), `Lista Básica` (`L43`) y `### 1.2 Habilidades Adquiridas` (`L107`, `L110`, `L121` originales).
-   - **Propuesta concreta (Original vs. Corregido):** *Original:* alternancia entre `Mano Torpe` y `Mano torpe`, y entre `Regla de la X` y `regla de la X`. → *Corregido:* unificado en **`Mano Torpe`** y **`Regla de la X`** en todo el capítulo. *Justificación:* Unifica los nombres propios de mecánicas y habilidades bajo criterio editorial uniforme.
-4. **Legibilidad y precisión de regla en `Pericias`:**
-   - **Archivo de referencia contrastado:** `Propuesta/NEW_Jugador_Cap03_Sistema_de_Tiradas.md` (L62) y `Manual Core/01_Libro_del_Jugador/01_Atributos.md` (L11).
-   - **Sección o línea exacta afectada en `Cap02`:** `### 1.4 Pericias` (`L140` original).
-   - **Propuesta concreta (Original vs. Corregido):** *Original:* `un personaje con Inteligencia 10 fracasará automáticamente...` → *Corregido:* precisa que `10` es rango de progresión en partida *(por encima del tope `8` en creación)* y que **ni siquiera un Crítico (`doble 6`) evita el fallo automático**. *Justificación:* Impide interpretar que se puede crear un `PJ` con Atributo `10` o salvar una Pericia faltante con doble `6`.
-5. **Posible contradicción de diseño (Modo A): Taxonomía de `Talentos` (`1.3` vs. `3.`):**
-   - **Archivo de referencia contrastado:** `Propuesta/NEW_Maestro_Cap03_Creacion_de_Trasfondos.md` (L58–60) y `Propuesta/PROPUESTA_Glosario_Trasfondos.md` (L14–20).
-   - **Sección o línea exacta afectada en `Cap02`:** `## Definición Base` (`L15`), `### 1.3 Talentos` (`L128`) y `## 3. Trasfondos de Efecto` (`L153` originales).
-   - **Propuesta concreta:** Marcado como posible ambigüedad taxonómica resuelta provisionalmente mediante enlace cruzado en `1.3` y `3.` sin alterar reglas: o bien `Talentos` permanece en `1.3` cuando funciona como Habilidad activa (`VOL + Telepatía`) y los conjuros puntuales quedan en `3. Trasfondos de Efecto`, o bien se separan todos los Talentos bajo `3.`. *(Nota de trazabilidad: `PROPUESTA_Glosario_Trasfondos.md` aún conserva `HAB`, `[POR DEFINIR: regla de la X]` y omite `Trasfondos de Efecto` y `PER` para futura corrección aparte.)*
-6. **Incidencia nominal para el autor/Lorena (`MBP: Breemont` vs. `Breemont`):**
-   - **Archivo de referencia contrastado:** `Manual Core/01_Libro_del_Jugador/00_Glosario.md` (L1) y `Propuesta/NEW_Geografia_Centro_Olimpia.md` (L12, L16).
-   - **Sección o línea exacta afectada en `Cap02`:** Transversal (`L75`, `L93`, `L97`, `L110`, `L131`, `L183` originales).
-   - **Propuesta concreta:** Se respeta la alternancia sin reescribirla unilateralmente (`MBP: Breemont` para el título del proyecto y `Breemont` para el mundo), dejando la incidencia escalada al usuario y a `Lorena` para fijar criterio único en el Glosario Core.
-
-### 3. Revisión de Jugy — Playtesting y QA de Juego (`[SUGERIDA]`)
-1. **[Confirmado — Impacto Crítico] Riesgo de *exploit* por ausencia de presupuesto inicial de `PG` y tope de Desventajas:**
-   - **Archivo de referencia contrastado:** `Propuesta/NEW_Maestro_Cap03_Creacion_de_Trasfondos.md` (L67, L105, L110–111) y `trabajadores/manuales/protocolo_creacion_trasfondos.md` (L51–52).
-   - **Sección o línea exacta afectada en `Cap02`:** `### Reglas de Uso y Coste` (`L28` original), `## 2. Trasfondos Pasivos` (`L145–149` original) y `## 4. Coste de los Trasfondos en Creación (PG)` (`L159–173` original).
-   - **Propuesta concreta:** *Simulación de mesa (suposición: creación de `PJ` con fórmula oficial y sin tope de Desventajas):* un jugador toma `Mente limitada [-10 PG]`, `Soberbio [-6 PG]` y `Cojo [-2 PG]` obteniendo **`+18 PG` gratuitos** desde el turno 1 para financiar poderes o estilos de combate de `15–18 PG` (como `Combo de la serpiente [15 PG]`), rompiendo el equilibrio del grupo. Se recomienda a `Dungy` y al usuario fijar un **presupuesto base de `PG` iniciales** y un **tope máximo de `PG` por Desventajas** (ej. máx. `50%` del presupuesto base o techo fijo) antes de cerrar `Cap02`.
-2. **[Confirmado — Impacto Alto] Curva matemática real entre base `3` (Básicas), base `5` / tope `8` (Atributos) y `ND` en mesa:**
-   - **Archivo de referencia contrastado:** `Manual Core/01_Libro_del_Jugador/01_Atributos.md` (L11, L15–16, L47) y `Propuesta/NEW_Jugador_Cap03_Sistema_de_Tiradas.md` (L45–60).
-   - **Sección o línea exacta afectada en `Cap02`:** `### 1.1 Habilidades Básicas` (`L77` original), `Regla de nivel 0` (`L70` original) y `OTROS DEPARTAMENTOS` (`L179` original, que citaba erróneamente `tope 10`).
-   - **Propuesta concreta:** *Simulación con `2d6` (media `7`):*
-     - *Perfil estándar (`Atributo 5 + Básica 3`):* promedio `15` (`58.33%` de éxito en `ND 15 Normal`; `16.67%` en `ND 18 Complicada`).
-     - *Perfil élite en creación (`Atributo 8 + Habilidad 5`, techo de Regla de la X):* promedio `20` (`97.22%` en `ND 15` considerando Pifia `doble 1` —`100%` aritmético—; `41.67%` en `ND 21 Difícil`).
-     - *Habilidad Adquirida en `0` (`Atributo 5 + 0`):* promedio `12` (`58.33%` en `ND 12 Fácil`, cae a `16.67%` en `ND 15`).
-     - *Caso límite `PER` negativo (`INT 2 + AGI 2 - 6 = -2`):* `PER + Alerta (3) = +1`, promedio `8` (falla incluso `ND 9 Muy fácil` más del `58%` de las veces). La escala funciona sin rupturas en torno a `ND 12–21`, validando el **tope `8` en creación** y la propuesta `Atributo + 0 + 2d6` para Adquiridas.
-3. **[Confirmado — Impacto Medio-Alto] Solapamiento táctico entre `Puntería` y `Disparo`, y condición de esquiva `+3` Iniciativa:**
-   - **Archivo de referencia contrastado:** `Propuesta/NEW_Jugador_Cap05_Combate.md` (L11–12, L16).
-   - **Sección o línea exacta afectada en `Cap02`:** `Lista Básica` (`L40`, `L45–46` originales), `### 1.1` ítem `7. Puntería` (`L85` original) y `### 1.2` ítem `9. Disparo` (`L103` original).
-   - **Propuesta concreta:** *Qué ocurría en mesa:* al incluir `"pistolas cortas"` en `Puntería` (Habilidad Básica gratis en nivel `3`), cualquier `PJ` disparaba pistolas desde nivel `3` sin invertir en `Disparo`, anulando el valor táctico de comprar `Disparo` y dejando sin asignación explícita los **arcos y flechas**. Corregido separando gatillo (`Disparo`) vs. arrojadizas/arcos (`Puntería`), y explicitando en `L40 original (L43 actual)` la restricción de `+3` Iniciativa para esquivar a distancia.
-4. **[Sospecha — Impacto Medio] Coste inicial `2 PX` en `Cap07` vs. progresión `1 PX × nivel deseado`:**
-   - **Archivo de referencia contrastado:** `Propuesta/NEW_Jugador_Cap07_Experiencia_y_Progresion.md` (L39–41).
-   - **Sección o línea exacta afectada en `Cap02`:** `### Reglas de Uso y Coste` (`L28` original).
-   - **Propuesta concreta:** *Sospecha de fricción en campaña:* adquirir una habilidad nueva cuesta `2 PX` (y luego `1 PX × nivel deseado`: nivel `2` = `2 PX`, nivel `3` = `3 PX`), pero `Cap07` no explicita si esos `2 PX` iniciales la colocan directamente en nivel `1` (pagando el doble que `1 × 1`) ni si aplican a `Pericias` (además de su requisito de trasfondo) frente a `Talentos` (`PX = PG`). Se eleva a `Dungy` para clarificación en `Cap07`.
-5. **[Sospecha — Impacto Medio] Redondeo hacia abajo a `0 PG` en trasfondos menores:**
-   - **Archivo de referencia contrastado:** `Manual Core/01_Libro_del_Jugador/01_Atributos.md` (L7) y `Propuesta/NEW_Maestro_Cap03_Creacion_de_Trasfondos.md` (L64, L118).
-   - **Sección o línea exacta afectada en `Cap02`:** `## 4. Coste de los Trasfondos en Creación (PG)` (`L159–173` original).
-   - **Propuesta concreta:** *Sospecha de abuso:* un trasfondo con `Valor 1 × Frecuencia 0.5 × Importancia 1 = 0.5` redondea hacia abajo a **`0 PG`**, lo que permitiría acumular rasgos menores de coste cero salvo que el Maestro de Calabozo fije mínimo `1 PG` o ajuste el Valor. Se recomienda a `Dungy` vigilar esa regla en creación.
-
-### 4. Revisión de Lorena — Narrativa y Lore Master (`[SUGERIDA]`)
-1. **Verificación canónica de referencias regionales, castas y bestiario en Habilidades:**
-   - **Archivo de referencia contrastado:** `Propuesta/NEW_Geografia_Centro_Olimpia.md` (L24–26, L32–41, L58–61), `Propuesta/NEW_Geografia_Norte_Apolonia.md` (L16–22, L37–39), `Propuesta/NEW_Geografia_Subsuelo_Aqueronte.md` (L13–30) y `Propuesta/NEW_Geografia_Paramo_Tierra_del_Silencio.md` (L36–39).
-   - **Sección o línea exacta afectada en `Cap02`:** `### 1.1 Habilidades Básicas` (`L79`, `L81–82`, `L86` originales) y `### 1.2 Habilidades Adquiridas` (`L95–98`, `L100`, `L102`, `L104`, `L106`, `L111–115` originales).
-   - **Propuesta concreta:** Validada la coherencia narrativa de todas las menciones: *Collar de Oro*, *Dinastía Káiser*, *Sabuesos de Argenta*, *Biblioteca de Placas*, *escritura/placas térmicas*, *Plaga de Cristal*, *Ley de la Máscara*, *aristocracia felina*, *Zumbido de 20 Hz de la Puerta de Hierro*, *Reflejos*, *Planta de Filtrado de Aqueronte*, *Monasterios Colgantes del Páramo* y *Vacío de Noth* coinciden con las fichas del mundo.
-2. **Anclaje narrativo del catálogo orientativo `[PROPUESTA PENDIENTE]` de `1.3 Talentos`:**
-   - **Archivo de referencia contrastado:** `Propuesta/NEW_Mistica_Terminos_y_Conceptos.md` (L9, L11, L16–17), `Propuesta/NEW_Mistica_Hechizos_Secretos_y_Prohibidos.md` (L8–11), `Propuesta/NEW_Geografia_Norte_Apolonia.md` (L20, L39) y `Propuesta/NEW_Geografia_Paramo_Tierra_del_Silencio.md` (L27–29).
-   - **Sección o línea exacta afectada en `Cap02`:** `### 1.3 Talentos` (`L128–132` originales).
-   - **Propuesta concreta:** Incorporados ejemplos evocadores pero funcionales para la mesa (*Telepatía / Fortaleza Mental*, *Umbramancia / Sintonía Umbral*, *Criomancia de Apolonia*, *Sintonía con El Osario*, *Oído Armónico al Zumbido de 20 Hz / Lectura de Reflejos*, *Resonancia del Acto I / Ecos del Páramo*) marcados explícitamente como `[PROPUESTA PENDIENTE]`.
-3. **Anclaje gremial y regional del catálogo orientativo `[PROPUESTA PENDIENTE]` de `1.4 Pericias`:**
-   - **Archivo de referencia contrastado:** `Propuesta/NEW_Geografia_Centro_Olimpia.md` (L37, L53, L61), `Propuesta/NEW_Geografia_Norte_Apolonia.md` (L30–39), `Propuesta/NEW_Geografia_Subsuelo_Aqueronte.md` (L19, L30), `Propuesta/NEW_Geografia_Paramo_Tierra_del_Silencio.md` (L23, L51) y `Propuesta/NEW_Mistica_Hechizos_Secretos_y_Prohibidos.md` (L11).
-   - **Sección o línea exacta afectada en `Cap02`:** `### 1.4 Pericias` (`L136–141` originales).
-   - **Propuesta concreta:** Ampliado el catálogo orientativo `[PROPUESTA PENDIENTE]` con oficios verificables del mundo (*Trampas*, *Ingeniería Rúnica*, *Cirugía de Plaga*, *Descifrado del Acto I y Escritura Térmica*, *Alquimia y Venenos de Aqueronte*, *Arcanomecánica e Ingeniería de Filtrado*, *Acústica Anti-Zumbido y Vidriería Especular*, *Estudios de Antimagia en Zona Muerta*).
-4. **Propuesta narrativa para `2. Trasfondos Pasivos` y elementos sujetos a ajuste del usuario:**
-   - **Archivo de referencia contrastado:** `Propuesta/NEW_Geografia_Centro_Olimpia.md` (L24–26, L75), `Propuesta/NEW_Geografia_Norte_Apolonia.md` (L16–17, L54, L67), `Propuesta/NEW_Geografia_Subsuelo_Aqueronte.md` (L13–25), `Propuesta/NEW_Geografia_Paramo_Tierra_del_Silencio.md` (L13–16) y `Propuesta/NEW_Mistica_Terminos_y_Conceptos.md` (L25).
-   - **Sección o línea exacta afectada en `Cap02`:** `## 2. Trasfondos Pasivos` (`L145–149` originales) y menciones a `Vulcania` / `Oeste` / `MBP: Breemont` (`L93`, `L98`, `L114`, `L139` originales).
-   - **Propuesta concreta:** Integrados ejemplos de origen y casta (*Collar de Oro*, *Correa de Cuero*, *El Bozal*, *Dinastía Lunar*, *Consejo de Caparazones*, *Hijo del Fango*, *Voto del Silencio Eterno*). **Suposiciones ajustables por el usuario:** (a) *Vulcania (Sur)* y los *corsarios del Oeste* cuentan con mención en `Olimpia` y `Apolonia`, pero siguen sin ficha geográfica dedicada; (b) la convivencia de `MBP: Breemont` vs. `Breemont` requiere decisión nominal única del usuario; (c) los conceptos pre-Burbuja como *El Osario* o *Sylkaria* permanecen sujetos a la armonización pendiente en `NEW_Mistica_Terminos_y_Conceptos.md`.
-
-OBSERVACIONES TÉCNICAS:
-- Segundo capítulo mecánico del **Libro del Jugador** (`Manual Core/01_Libro_del_Jugador/02_Trasfondos.md`), adaptado íntegramente al español y a la ambientación de *MBP: Breemont* (`Maestro de Calabozo`, mascotas conscientes, tecnología residual del Acto I y mística local).
-- **Correcciones normativas aplicadas (`2026-12-03`):** Unificados `Técnica (TEC)` (reemplazando `HAB`), suma con `PER` en `Alerta`/`Puntería`/`Disparo`/`Artillería`, delimitación `Puntería` (arcos y flechas, sin pistolas cortas) vs. `Disparo`, fórmula `Atributo + Habilidad + 2d6 >= ND`, fallos automáticos (`1` / `2`), consumo de `AGU`, costes en `PX` (`2 PX` / `1 PX × nivel` / `PX = PG`), fórmula y tablas completas de `PG` (`Valor × Frecuencia × Importancia` sin `×0.2`), y tope `8` en creación.
-- **Elementos `[POR DEFINIR]` / `[PROPUESTA PENDIENTE]` vigentes:** Presupuesto total de `PG` iniciales del `PJ` y tope máximo de `PG` por Desventajas; regla de nivel `0` en Habilidades Adquiridas (`Atributo + 0 + 2d6`) y Talentos (`Opción A/B`); desarrollo definitivo de **Trasfondos Pasivos**; catálogos orientativos abiertos de **Talentos** y **Pericias**. *(La Regla de la X quedó cerrada en `5`, y los costes en `PX`/`PG` quedaron cerrados en fórmula.)*
-- **Nota de trazabilidad externa:** `Propuesta/PROPUESTA_Glosario_Trasfondos.md` conserva referencias obsoletas (`HAB`, `[POR DEFINIR: regla de la X]`, omisión de `PER` y de `Trasfondos de Efecto`) y requerirá actualización independiente sin haber sido modificado en esta revisión.
-
-[ESTADO: EN ESPERA]

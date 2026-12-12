@@ -1,9 +1,3 @@
-TITULO: [TIPO: NEW]_Jugador_Cap07_Experiencia_y_Progresion.md
-CLASIFICACIÓN: [clasificacion: SISTEMAS_MECANICAS]
-DESTINO_CORE: Manual Core/01_Libro_del_Jugador/07_Experiencia_y_Progresion.md
-AUTOR: Dungy (reglas aportadas por el usuario)
-
-CONTENIDO DEL DOCUMENTO:
 # Capítulo 7: Experiencia y Progresión
 
 Los **Puntos de Experiencia (`PX`)** se obtienen al avanzar en las sesiones y permiten mejorar al personaje (`PJ`) de forma progresiva.
@@ -41,15 +35,3 @@ Al cierre de la partida, el **Maestro de Calabozo** evalúa cuatro ejes para rep
 - **Nuevos poderes o trasfondos:** Por norma general no se adquieren con experiencia salvo autorización del **Maestro de Calabozo**; en tal caso, su coste en `PX` equivale a su coste inicial en `PG`.
 - **Mejorar `Vitalidad (VIT)` y `Aguante (AGU)`:** Cuesta **`2 PX` por cada `+1` de bonificación virtual a `CON`** aplicada únicamente al cálculo de salud y aguante *(ej.: sumar `+3` a `CON` solo para `VIT`/`AGU` cuesta `3 × 2 = 6 PX`)*.
 - **`[POR DEFINIR]` Subida de Atributos Primarios con `PX`:** Coste en `PX` para subir Atributos Primarios (especialmente de `8` hacia `9–10` y rangos heroicos `11+`).
-
----
-
-OTROS DEPARTAMENTOS:
-- **[SUGERIDA] Dungy (Sistemas y Mecánicas):** Definir el coste en `PX` para subir Atributos Primarios y conectar el coste de creación en `Cap02_Trasfondos`.
-- **[SUGERIDA] Shespy (Edición y Estilo):** Revisión final antes de promover a `Manual Core/`.
-
-OBSERVACIONES TÉCNICAS:
-- Capítulo 7 del **Libro del Jugador** (`Manual Core/01_Libro_del_Jugador/07_Experiencia_y_Progresion.md`).
-- Resuelve la progresión de habilidades y el escalado rápido de `VIT`/`AGU` anunciado en el Capítulo 1.
-
-[ESTADO: EN ESPERA]

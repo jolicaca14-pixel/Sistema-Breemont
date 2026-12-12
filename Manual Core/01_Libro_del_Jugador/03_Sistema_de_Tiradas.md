@@ -1,9 +1,3 @@
-TITULO: [TIPO: NEW]_Jugador_Cap03_Sistema_de_Tiradas.md
-CLASIFICACIÓN: [clasificacion: SISTEMAS_MECANICAS]
-DESTINO_CORE: Manual Core/01_Libro_del_Jugador/03_Sistema_de_Tiradas.md
-AUTOR: Dungy (con reglas base aportadas por el usuario; validado por Jugy y Shespy)
-
-CONTENIDO DEL DOCUMENTO:
 # Capítulo 3: Sistema de Tiradas y Dificultad
 
 ## Fórmula Central de Resolución
@@ -62,14 +56,3 @@ Para tareas prolongadas (como trepar, investigar en archivos, disputar una parti
   - **Crítico (Doble `6`):** Al obtener **doble `6`** en los `2` dados finales, **la tirada es éxito automático** *(salvo imposibilidad física absoluta, falta de Pericia o restricción de fallo automático)*, el jugador gana **`2` puntos de Fortuna** *(sin superar el máximo de `3`, y sujeto a la regla de no ganar Fortuna si se gastó Fortuna en la tirada)* y, en combate, inflige **doble daño base del arma** (`(DÑ × 2) + Éxitos`, ver Capítulo 5).
   - **Pifia (Doble `1`):** Al obtener **doble `1`** en los `2` dados finales, **la tirada es fallo automático**, el **Maestro de Calabozo** gana **`2` puntos de Infortunio** *(hasta su tope de `3 × PJ`, mín. `6`, máx. `15`)*, **todas las Reacciones del personaje sufren `1` Desventaja hasta el final de su próximo turno** *(ver Capítulo 4)* y, especialmente fuera de combate, **el Maestro de Calabozo puede imponer una consecuencia negativa acorde a la acción realizada**.
 - **Regla de Consecuencias (para el Maestro de Calabozo):** Antes de pedir una tirada, ten claro qué sucede tanto si el personaje tiene éxito como si falla; evita solicitar tiradas innecesarias cuyas consecuencias de fallo bloqueen la historia de forma absurda.
-
----
-
-OTROS DEPARTAMENTOS:
-- **[SUGERIDA] Dungy (Sistemas y Mecánicas):** Definir tabla de usos/costes de **Infortunio** en el *Libro del Maestro de Calabozo* cuando se aborde ese libro.
-
-OBSERVACIONES TÉCNICAS:
-- Capítulo 3 del **Libro del Jugador** (`Manual Core/01_Libro_del_Jugador/03_Sistema_de_Tiradas.md`).
-- Validado por `Dungy`, `Jugy` y `Shespy` el `2026-12-03`: cerrados `>= ND`, escalón `24 (Ardua)`, Crítico/Pifia automáticos, gasto de Fortuna previo (hasta `3`), cancelación `1:1` y pulidos editoriales. Listo para revisión final del usuario.
-
-[ESTADO: EN ESPERA]

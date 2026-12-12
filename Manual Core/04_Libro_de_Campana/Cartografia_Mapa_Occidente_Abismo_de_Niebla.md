@@ -1,8 +1,3 @@
-TITULO: [TIPO: NEW]_Cartografia_Mapa_Occidente_Abismo_de_Niebla.md
-CLASIFICACIÓN: [clasificacion: CARTOGRAFIA]
-DESTINO_CORE: Manual Core/04_Libro_de_Campana/Cartografia_Mapa_Occidente_Abismo_de_Niebla.md
-
-CONTENIDO DEL DOCUMENTO:
 # Cartografía Regional: Occidente — El Abismo de Niebla (Poseidonia y Eolia)
 
 > **Tipo de mapa:** Mapa regional esquemático (Planta Aérea) + Corte Vertical del Abismo + Matriz de Rutas Locales y Conexiones Externas.
@@ -153,15 +148,3 @@ La región Occidental es un ecosistema tridimensional regido por la gravedad alt
 | `=====>` | Paso de montaña o ruta aérea de salida hacia regiones vecinas |
 | `||` / `vv` | Descenso vertical (campanas de presión / ascensores hacia el fondo y Aqueronte) |
 | `▲▲▲` | Nivel en ascenso activo de la **Marea de Niebla (Año 1000)** |
-
-OTROS DEPARTAMENTOS:
-- **[SUGERIDA] Dungy (Sistemas y Mecánicas):** Validar reglas de navegación aérea en barcos voladores, visibilidad reducida por Marea de Niebla, daño eléctrico por descarga de Anguilas de Trueno, explosión de Medusas de Vapor y caídas al vacío en los puentes/palafitos de Eolia y Poseidonia.
-- **[SUGERIDA] Davinci (Arte Conceptual):** Definir estilo gráfico, paleta púrpura/humedad e iconografía ilustrada para el mapa regional de Occidente (palafitos de Poseidonia, islas flotantes de Eolia y haz invertido del Faro de Hades).
-- **[SUGERIDA] Lorena (Lore y Coherencia):** Confirmar si la disposición relativa provisional del Astillero de las Nubes (entre Poseidonia y Eolia), la Isla de los Perdidos (borde oeste) y el Faro de Hades (acceso sur hacia Aqueronte) encaja con las escenas planificadas de campaña.
-
-OBSERVACIONES TÉCNICAS:
-- **Coherencia con Mapa Maestro:** Todos los tiempos de viaje externos (Poseidonia ↔ Eolia: 0,5–1 día; Olimpia/Puerto Hermes ↔ Poseidonia: 2–3 días; Eolia/Poseidonia ↔ Apolonia/Olimpia: 1–3 días; Abismo ↔ Aqueronte: 1–2 días) y la orientación (Norte arriba, Cordillera Occidental al Este) coinciden exactamente con `Manual Core/04_Libro_de_Campana/Cartografia_Mapa_Maestro_Breemont.md`.
-- **Suposiciones espaciales declaradas:** Dado que `NEW_Geografia_Occidente_Abismo_de_Niebla.md` enumera el Astillero de las Nubes, la Isla de los Perdidos y el Faro de Hades sin coordenadas internas exactas, se posicionaron siguiendo lógica funcional y de juego: el Astillero en el corredor intermedio entre Poseidonia y Eolia; la Isla de los Perdidos en la periferia oeste de la deriva; y el Faro de Hades en el sector sur-inferior supervisando el pozo vertical hacia el fondo y Aqueronte.
-- **Directriz de serie regional:** Este documento inaugura la serie de mapas regionales independientes solicitada por el usuario (pendientes: Centro, Norte, Sur, Oriente, Subsuelo y Páramo).
-
-[ESTADO: EN ESPERA]

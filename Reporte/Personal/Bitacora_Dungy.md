@@ -362,3 +362,24 @@ Archivo: Propuesta/NEW_Jugador_Cap04_Turnos_y_Acciones.md (solo lectura; sin mod
 Acción: Diseñada propuesta minimalista alineada con el motor 2d6/ND/3 Acciones (recarga al final del turno) y Cap05_Combate.md: tabla de costes de acciones (0, 1, 2 y 3 Acciones sin duplicar mecánicas de combate de Cap05), catálogo de 6 Reacciones estándar de 1 Acción (Esquiva Activa con umbral +3 INI a distancia, Bloqueo/Parada enlazado a Cap05, Intercepción/Oportunidad, Defensa Mental, Cubrir Aliado e Interrupción Contextual), y puntos de decisión para el usuario sobre Iniciativa (PER + Alerta + INI arma fijo vs. +2d6), Movimiento (AGI casillas/Acción + terreno difícil) y conducta de Defensa Mental con 0 Acciones.
 Estado: Propuesta entregada a Jarvis para aprobación/ajuste del usuario
 Pendiente: Aprobación del usuario para integrar las tablas en NEW_Jugador_Cap04_Turnos_y_Acciones.md y cerrar el pendiente de bloqueo con escudo en Cap05.
+
+
+[2026-12-12 07:12] - Creación de Nueva Propuesta: Peligros Específicos de Breemont (Libro del MC)
+Archivo: Propuesta/NEW_Maestro_Peligros_Especificos_Breemont.md
+Acción: Creada propuesta NEW de mecánicas listas para mesa vinculando los peligros regionales canónicos del Libro de Campaña con el motor oficial de 06_Peligros_y_Estados.md (niveles 3/5/7/9, CON + Atletismo vs ND 15 + Nivel, VOL + Coraje para peligros psíquicos, VIT/AGU sin DC en daño interno/psíquico, ejemplos numéricos y Tabla Maestra de Referencia Rápida): Plaga de Cristal (Olimpia), Zumbido 20 Hz y Aura de Desesperanza (Apolonia/Puerta de Hierro), Zona Muerta y Pared Blanca (Páramo), Drenaje Profundo y Blinky (Aqueronte), Calor Extremo y Óxido Viviente (Vulcania), Marea de Niebla, Anguilas de Trueno y Fulgomancia ambiental (Abismo de Niebla / Campos de Pan). Invocaciones emitidas: Jugy [OBLIGATORIA], Shespy [OBLIGATORIA], Lorena [SUGERIDA].
+Estado: En espera de revisión departamental y aprobación del usuario ([ESTADO: EN ESPERA])
+Pendiente: Atender observaciones de playtesting (Jugy), estilo/terminología (Shespy) y lore (Lorena) cuando Jarvis las remita.
+
+
+[2026-12-12 07:35] - Revisión Obligatoria y Plantilla Oficial de Bestiario: El Comodrilo
+Archivo: Propuesta/NEW_Bestiario_Subsuelo_El_Comodrilo.md
+Acción: Reemplazado el bloque temporal d20 por la ficha oficial de combate MBP: Breemont (Nivel 4 — Depredador Apex, ND calculado 7; FUE 9, AGI 4, CON 9, PER 5, VOL 6; VIT 45, AGU 45, DC 4, Armadura Natural 2, Iniciativa 7, 3 Acciones, Mov 4 m tierra / 7 m agua; Mordisco de Resortes 1 Acción 2d6+11 DÑ 6 Letal + Sangrado fijo 2 VIT; El Descanso Eterno 2 Acciones VS 2d6+11, Atrapado con 6 No Letal + 3 AGU asfixia interna y escape FUE+Atletismo ND 18; Reacciones Mordisco de Emboscada y Repliegue al Drenaje; pasivas Relleno Absorbente, Inflamable ×2 y Camuflaje de Basura +1 Ventaja). Marcadas como [COMPLETADA] Dungy y Lorena, abierta [SUGERIDA] Davinci y añadida [SUGERIDA] Jugy.
+Estado: En espera de aprobación hacia Manual Core ([ESTADO: EN ESPERA] conservado)
+Pendiente: Playtesting de balance en mesa por Jugy si el usuario lo autoriza.
+
+
+[2026-12-12 07:38] - Revisión Obligatoria de Bestiario: Taxonomía de la Mugre Viviente
+Archivo: Propuesta/NEW_Bestiario_Subsuelo_Mugre_Viviente.md
+Acción: Reemplazadas las estadísticas temporales d20 por 3 fichas oficiales calibradas al motor 2d6/ND/3 Acciones/VIT-AGU-DC siguiendo la plantilla exacta de El Comodrilo: (1) El Tapón (Nivel 3 Constructo, ND 4, VIT 30, AGU 33, DC 3, Armadura 2, Ahogar en Mugre 2d6+9 DÑ 4 No Letal + 2 Letal ácido, Atasco ND 15 con drenaje fijo 2 AGU + 2 VIT / cura 3 VIT, resistencia física 1/2, Fuego ×2); (2) Cardumen de Neones Ciegos (Nivel 1 Enjambre, ND 3, VIT 15, AGU 21, DC 1, Esquiva 2d6+10, Descarga Estática 2d6+8 DÑ 3 Letal eléctrico, Frenesí Galvánico +1 Ventaja vs metal/mojados, Luz Hipnótica VOL+Coraje/Concentración vs ND 15 o pierde 1 Acción, Enjambre 1/2 individual / ×2 área); (3) La Tortuga de Guerra (Nivel 4 Tanque, ND 6 / efectivo 7, VIT 40, AGU 45, DC 4, Armadura Natural 5, Mordisco Rompehuesos 2d6+11 DÑ 7 Letal, Giro de Válvula 2 Acciones área 2d6+10 DÑ 5 No Letal + Armadura 7, debilidad Volcar FUE+Atletismo ND 18 o Geomancia/Magnetismo: Armadura 0 + 1 Desventaja en Defensa). Marcada [COMPLETADA] Dungy, abiertas [SUGERIDA] Davinci y Jugy; conservado lore y [ESTADO: EN ESPERA].
+Estado: En espera de aprobación hacia Manual Core ([ESTADO: EN ESPERA] conservado)
+Pendiente: Playtesting de balance en mesa por Jugy si el usuario lo autoriza.
