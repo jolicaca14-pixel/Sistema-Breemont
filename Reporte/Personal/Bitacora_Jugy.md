@@ -31,3 +31,9 @@ Archivo: Propuesta/PROPUESTA_Cap05_Playtest_Balance_Combate.md
 Acción: Creada propuesta de balance para 05_Combate.md con simulaciones de TTK/TTKO (CON 5/8, 2d6), Crítico Letal (riesgo de one-shot con DÑ 10), bypass y exploit en FR/FA, regla muerta de INI +3 para esquivar proyectiles, rotura matemática de la Regla Opcional (Combate Simplificado) y falta de incentivo de FUE frente a TEC/PER. Invocaciones OBLIGATORIAS registradas a Dungy y Shespy.
 Estado: Completado ([ESTADO: EN ESPERA] en Propuesta/)
 Pendiente: Revalidar Cap05 cuando el usuario elija las opciones de parche y se definan las tablas de Armas, Armaduras y Escudos.
+
+[2026-12-13 22:07] - Revisión Cruzada de Ideas (Oleada 1)
+Archivo: Ideas/IDEA_Descanso_y_Campamento.md, Ideas/IDEA_Escasez_Regional_y_Favor.md
+Acción: Atendidas solicitudes de ayuda de Dungy (#10). En Descanso y Campamento se señalaron riesgos de spam de Respiro Breve, desequilibrio entre coste de suministros vs. Infortunio y fricción si el Infortunio interrumpe campamentos. En Escasez Regional y Favor se señalaron riesgos de contabilidad pesada y exploit de arbitraje entre regiones, recomendando 3 etiquetas por categoría y Favor grupal discreto.
+Estado: Completado (secciones `### Revisión de Jugy` añadidas sin alterar texto original ni `[ESTADO: EN ESPERA]`)
+Pendiente: Ejecutar playtesting en mesa cuando ambas ideas pasen a `Propuesta/` como `NEW`.

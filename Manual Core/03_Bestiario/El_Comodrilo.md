@@ -1,9 +1,3 @@
-TITULO: [TIPO: NEW]_Bestiario_Subsuelo_El_Comodrilo.md
-CLASIFICACIÓN: [clasificacion: BESTIARIO_MECANICAS]
-DESTINO_CORE: Manual Core/03_Bestiario/El_Comodrilo.md
-AUTOR: Usuario (integrado directamente como canon)
-
-CONTENIDO DEL DOCUMENTO:
 # BESTIARIO: El Comodrilo (*Crocodylus Flex*) — Nivel 4
 
 > **Región:** Subsuelo (Aqueronte y el Drenaje Profundo).  
@@ -59,18 +53,3 @@ CONTENIDO DEL DOCUMENTO:
 ## Ecología en el Drenaje (Lore Adicional)
 - **El Mito del "Rey King Size":** Los Escamosos de Aqueronte cuentan historias sobre un Comodrilo legendario de tamaño *"King Size"* en lo más profundo de las tuberías, tan grande que bloquea el flujo del agua y tiene joyas de los Amos incrustadas entre sus resortes.
 - **Simbiosis:** Las **Ratas Gigantes** a veces usan a los Comodrilos como balsas para cruzar zonas inundadas; el Comodrilo las tolera porque limpian los restos de comida atrapados entre sus resortes.
-
----
-
-OTROS DEPARTAMENTOS:
-- **[COMPLETADA] Dungy (Sistemas y Mecánicas):** Estadísticas migradas al estándar oficial `2d6` blanco/negro, `ND`, `3` Acciones, `VIT`/`AGU`/`DC`, Armadura Natural y Nivel de Desafío de `Manual Core/` (2026-12-12); formato listo como plantilla base para `03_Bestiario/`.
-- **[COMPLETADA] Lorena (Lore y Coherencia):** Unificado como Comodrilo gigantesco y único depredador apex del drenaje por decisión directa del usuario (2026-12-12), resolviendo la referencia previa al "Cocodrilo Albino".
-- **[SUGERIDA] Davinci (Arte Conceptual):** Ilustración y hoja de diseño del *Crocodylus Flex* y del mítico *Rey King Size*.
-- **[SUGERIDA] Jugy (Playtesting y Balance):** Validar en mesa la letalidad del *Mordisco de Resortes* (`DÑ 6 Letal` + Sangrado `2`) y la curva de escape de *El Descanso Eterno* (`ND 18` + asfixia `3 AGU/turno`) frente a un grupo de `3–4` PJ de nivel `3–4`.
-
-OBSERVACIONES TÉCNICAS:
-- Primer documento dedicado a `Manual Core/03_Bestiario/` creado en `Propuesta/` y primera plantilla oficial de ficha de monstruo calibrada al motor `MBP: Breemont`.
-- Integrado directamente desde el lore y ficha definidos por el usuario; confirmado (2026-12-12) como **Comodrilo gigantesco** y único depredador apex del drenaje (unificado con la referencia previa al "Cocodrilo Albino").
-- Revisión mecánica obligatoria de Dungy completada (2026-12-12): eliminados dados ajenos (`1d4`, `1d8`, `2d6` de daño) y términos `d20` (`CD 14`, `PV`, `Acción Principal`); conservada `VIT 45` vía `CON 9 × 5`.
-
-[ESTADO: EN ESPERA]

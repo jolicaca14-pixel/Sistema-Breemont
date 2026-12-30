@@ -52,3 +52,24 @@ Archivo: Propuesta/NEW_Geografia_Sur_Vulcania.md
 Acción: Armonizada directamente la cronología de la Guerra de los Quinientos Años con Manual Core/04_Libro_de_Campana/Geografia_Centro_Olimpia.md (Año 150 escaramuzas y guerras fronterizas por recursos; Año 400 escalada a invasión masiva/guerra total que origina la Guardia de Hierro en Olimpia; Año 680 Tratado de la Ceniza tras ~530 años de hostilidades intermitentes). Conectada orgánicamente la Plaga del Óxido Rojo (Año 750) con el Este (posible represalia o esporas fúngico-textiles filtradas desde la Selva de Tapices tras la invasión con fuego del Año 450) y con el Subsuelo (fugas corrosivas desde las tuberías térmicas compartidas con Aqueronte, donde abunda el Musgo de Óxido). Normalizados encabezados a #/##/###, verificada grafía 100 % Breemont/Olimpia y marcada invocación de Lorena como [COMPLETADA] sin alterar [ESTADO: EN ESPERA], Manual Core/ ni Reporte/Estado_Documentos.md.
 Estado: Armonización completada en Propuesta/, listo para traslado a Manual Core/
 Pendiente: Traslado a Manual Core/ por Jarvis.
+
+
+[2026-12-14 03:05] - Generación de Ideas Narrativas (Swarm Creativo)
+Archivo: Ideas/IDEA_Los_Testamentarios_del_Collar.md, Ideas/IDEA_La_Procesion_de_las_Campanas_Mudas.md
+Acción: Creadas 2 ideas breves (máx. 2 párrafos de contenido) con plantilla oficial [TIPO: IDEA], [AUTOR: Lorena] y [ESTADO: EN ESPERA], coherentes con el canon de Manual Core/04_Libro_de_Campana/. Registradas solicitudes de ayuda para Davinci y Dungy (Los Testamentarios del Collar) y para Colon y Davinci (La Procesión de las Campanas Mudas). Sin editar Manual Core/, Propuesta/ ni Reporte/Estado_Documentos.md.
+Estado: Completado y en espera de revisión/aprobación del usuario
+Pendiente: Ninguno.
+
+
+[2026-12-14 03:07] - Revisiones Cruzadas de Lore (Oleada 1)
+Archivo: Ideas/IDEA_Ruta_Subterranea_Sifon_de_las_Valvulas.md, Ideas/IDEA_Asentamiento_Fronterizo_Paso_del_Carrete_Roto.md, Ideas/IDEA_Arte_Escena_Rey_King_Size_Aqueronte.md, Ideas/IDEA_Arte_Identidad_Grafica_Union_de_Acero.md
+Acción: Atendidas 4 [SOLICITUD_AYUDA: Lorena] de Colon y Davinci añadiendo sección breve `### Revisión de Lorena` antes de `[ESTADO: EN ESPERA]` sin alterar texto original ni estados: (1) toponimia, facciones del Pacto Tóxico y señales de contrabandistas en el Sifón de las Válvulas; (2) peaje neutral (*Los Hilanderos del Peaje*), origen post-Tratado de la Ceniza y tensiones Campos de Pan/Vulcania en el Paso del Carrete Roto; (3) catálogo de reliquias domésticas sin spoilers del Acto I para el Rey King Size; (4) validación del emblema yunque-engranaje y distintivos de Escamosos y Cánidos Molosos tras la Carta de Derechos Térmicos para la Unión de Acero.
+Estado: Completado
+Pendiente: Ninguno.
+
+
+[2026-12-14 03:09] - Revisiones Cruzadas de Lore (Oleada 2)
+Archivo: Ideas/IDEA_Descanso_y_Campamento.md, Ideas/IDEA_Escasez_Regional_y_Favor.md
+Acción: Atendidas las 2 [SOLICITUD_AYUDA: Lorena] de Dungy añadiendo sección breve `### Revisión de Lorena` antes de `[ESTADO: EN ESPERA]` sin alterar texto original, revisión de Jugy ni estados: (1) mapa de refugios seguros y riesgos ambientales al acampar por región (Centro/Norte, Oriente/Occidente, Sur/Subsuelo y Páramo); (2) bienes críticos/restringidos por región y conductas que construyen o rompen el Favor con las facciones principales de Breemont.
+Estado: Completado
+Pendiente: Ninguno.

@@ -23,3 +23,21 @@ Archivo: Propuesta/NEW_Cartografia_Mapa_Occidente_Abismo_de_Niebla.md
 Acción: Creado el primer mapa regional independiente siguiendo la nueva directriz oficial del usuario y el canon de NEW_Geografia_Occidente_Abismo_de_Niebla.md en coherencia con Manual Core/04_Libro_de_Campana/Cartografia_Mapa_Maestro_Breemont.md. Incluye mapa esquemático ASCII en planta, corte vertical estratificado del Abismo (con nivel ascendente de la Marea de Niebla en Año 1000), tabla de puntos de interés tácticos, matriz de rutas locales/externas (Poseidonia, Eolia, Astillero de las Nubes, Isla de los Perdidos, Faro de Hades, descenso vertical a Aqueronte y conexiones hacia Apolonia y Olimpia) y leyenda. Invocaciones sugeridas generadas para Dungy, Davinci y Lorena. Sin cambios en Manual Core/, Estado_Documentos.md ni etiquetas [ESTADO: EN ESPERA].
 Estado: EN ESPERA (entregado a Jarvis)
 Pendiente: (1) Nueva directriz oficial del usuario: crear los mapas regionales aparte para las demás regiones de Breemont (Centro, Norte, Sur, Oriente, Subsuelo y Páramo); (2) Resolver los 4 huecos espaciales pendientes del Mapa Maestro si el usuario los define.
+
+[2026-12-14] - Generación de Ideas Cartográficas (Swarm)
+Archivo: Ideas/IDEA_Ruta_Subterranea_Sifon_de_las_Valvulas.md y Ideas/IDEA_Asentamiento_Fronterizo_Paso_del_Carrete_Roto.md
+Acción: Creadas 2 ideas espaciales originales en `Ideas/` con formato de `protocolo_archivos.md`, `[TIPO: IDEA]`, `[AUTOR: Colon]`, `[ESTADO: EN ESPERA]` y `CONTENIDO DEL DOCUMENTO` de 2 párrafos máximo, alineadas con `Manual Core/04_Libro_de_Campana/Cartografia_Mapa_Maestro_Breemont.md`. Registradas `[SOLICITUD_AYUDA]` a Dungy y Lorena (Sifón de las Válvulas) y a Lorena y Davinci (Paso del Carrete Roto). Sin cambios en `Manual Core/`, `Propuesta/` ni `Reporte/Estado_Documentos.md`.
+Estado: EN ESPERA (reportado a @coordinator)
+Pendiente: (1) Mapas regionales aparte de Breemont (Centro, Norte, Sur, Oriente, Subsuelo y Páramo); (2) Resolver los 4 huecos espaciales pendientes del Mapa Maestro cuando el usuario los defina.
+
+[2026-12-14] - Revisión Cruzada Cartográfica (Oleada 1 — Solicitud de Lorena)
+Archivo: Ideas/IDEA_La_Procesion_de_las_Campanas_Mudas.md
+Acción: Atendida `[SOLICITUD_AYUDA: Colon]` añadiendo `### Revisión de Colon` con trazado nocturno SO → NE (2–3 noches desde Olimpia/Jardines de Dionisio a las cumbres Centro-Norte de la Cordillera Oriental), paso estrecho (Pilares Cortados / puentes del Año 850), refugios diurnos y punto de emboscada (Embudo de la Niebla Muda) antes de la Zona Muerta. Sin modificar el texto original ni `[ESTADO: EN ESPERA]`.
+Estado: EN ESPERA (reportado a @coordinator)
+Pendiente: (1) Mapas regionales aparte de Breemont (Centro, Norte, Sur, Oriente, Subsuelo y Páramo); (2) Resolver los 4 huecos espaciales pendientes del Mapa Maestro cuando el usuario los defina.
+
+[2026-12-14] - Revisión Cruzada Cartográfica (Oleada 2 — Solicitud de Davinci)
+Archivo: Ideas/IDEA_Arte_Identidad_Grafica_Union_de_Acero.md
+Acción: Atendida `[SOLICITUD_AYUDA: Colon]` añadiendo `### Revisión de Colon` para alinear el emblema sindical y las marcas de tuberías de Vulcania con la leyenda cartográfica del futuro mapa del Sur (marcador octogonal partido con núcleo dorado para Vulcania, doble línea remachada en latón para la Tubería Madre diferenciada del Gran Canal `|||`, y achurado diagonal rojo para zonas de Turno Doble/Proyecto Titán). Sin modificar texto original, revisión de Lorena ni `[ESTADO: EN ESPERA]`.
+Estado: EN ESPERA (reportado a @coordinator)
+Pendiente: (1) Mapas regionales aparte de Breemont (Centro, Norte, Sur, Oriente, Subsuelo y Páramo); (2) Resolver los 4 huecos espaciales pendientes del Mapa Maestro cuando el usuario los defina.

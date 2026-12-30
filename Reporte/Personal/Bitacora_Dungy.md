@@ -383,3 +383,24 @@ Archivo: Propuesta/NEW_Bestiario_Subsuelo_Mugre_Viviente.md
 Acción: Reemplazadas las estadísticas temporales d20 por 3 fichas oficiales calibradas al motor 2d6/ND/3 Acciones/VIT-AGU-DC siguiendo la plantilla exacta de El Comodrilo: (1) El Tapón (Nivel 3 Constructo, ND 4, VIT 30, AGU 33, DC 3, Armadura 2, Ahogar en Mugre 2d6+9 DÑ 4 No Letal + 2 Letal ácido, Atasco ND 15 con drenaje fijo 2 AGU + 2 VIT / cura 3 VIT, resistencia física 1/2, Fuego ×2); (2) Cardumen de Neones Ciegos (Nivel 1 Enjambre, ND 3, VIT 15, AGU 21, DC 1, Esquiva 2d6+10, Descarga Estática 2d6+8 DÑ 3 Letal eléctrico, Frenesí Galvánico +1 Ventaja vs metal/mojados, Luz Hipnótica VOL+Coraje/Concentración vs ND 15 o pierde 1 Acción, Enjambre 1/2 individual / ×2 área); (3) La Tortuga de Guerra (Nivel 4 Tanque, ND 6 / efectivo 7, VIT 40, AGU 45, DC 4, Armadura Natural 5, Mordisco Rompehuesos 2d6+11 DÑ 7 Letal, Giro de Válvula 2 Acciones área 2d6+10 DÑ 5 No Letal + Armadura 7, debilidad Volcar FUE+Atletismo ND 18 o Geomancia/Magnetismo: Armadura 0 + 1 Desventaja en Defensa). Marcada [COMPLETADA] Dungy, abiertas [SUGERIDA] Davinci y Jugy; conservado lore y [ESTADO: EN ESPERA].
 Estado: En espera de aprobación hacia Manual Core ([ESTADO: EN ESPERA] conservado)
 Pendiente: Playtesting de balance en mesa por Jugy si el usuario lo autoriza.
+
+
+[2026-12-14 03:05] - Generación de Ideas de Sistemas y Mecánicas
+Archivo: Ideas/IDEA_Descanso_y_Campamento.md, Ideas/IDEA_Escasez_Regional_y_Favor.md
+Acción: Creadas 2 ideas breves (máx. 2 párrafos conceptuales, sin matemáticas cerradas) en `Ideas/` con encabezados `[TIPO: IDEA]`, `[AUTOR: Dungy]` y `[ESTADO: EN ESPERA]`: (1) Subsistema de Descanso y Campamento vinculando VIT/AGU, suministros y cesión de Infortunio; (2) Subsistema de Escasez Regional y Favor de Facciones complementando el Sistema de Monedas. Incluidas solicitudes `[SOLICITUD_AYUDA: ...]` para Jugy y Lorena.
+Estado: En espera de revisión/aprobación del usuario (`[ESTADO: EN ESPERA]`)
+Pendiente: Si el usuario aprueba alguna idea, desarrollarla como `NEW` en `Propuesta/` con fórmulas y ejemplos numéricos.
+
+
+[2026-12-14 03:07] - Revisión Cruzada (Oleada 1): Los Testamentarios del Collar
+Archivo: Ideas/IDEA_Los_Testamentarios_del_Collar.md
+Acción: Atendida `[SOLICITUD_AYUDA: Dungy]` añadiendo `### Revisión de Dungy` antes de `[ESTADO: EN ESPERA]`. Propuesto resolver fachada/sospecha con Tirada Sostenida + Infortunio (sin subsistema redundante), tratar papeles/esmalte como equipo con coste de mantenimiento, y señalada la discrepancia económica («Ecos» vs. moneda oficial **Real** en `Sistema_de_Monedas.md`).
+Estado: Revisión completada (`[ESTADO: EN ESPERA]` conservado)
+Pendiente: Ninguno
+
+
+[2026-12-14 03:09] - Revisión Cruzada (Oleada 2): El Sifón de las Válvulas
+Archivo: Ideas/IDEA_Ruta_Subterranea_Sifon_de_las_Valvulas.md
+Acción: Atendida `[SOLICITUD_AYUDA: Dungy]` añadiendo `### Revisión de Dungy` justo antes de `[ESTADO: EN ESPERA]`, sin tocar texto original ni `### Revisión de Lorena`. Validados costes de agua tóxica (terreno difícil + peligro ambiental `CON + Atletismo`), visibilidad en niebla (`1` Desventaja en `PER`/distancia) y coste/efecto de accionar la esclusa (`2` Acciones o Tirada Sostenida + empuje resistido con `FUE + Atletismo`).
+Estado: Revisión completada (`[ESTADO: EN ESPERA]` conservado)
+Pendiente: Ninguno

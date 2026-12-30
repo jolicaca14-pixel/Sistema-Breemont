@@ -1,10 +1,5 @@
-TITULO: [TIPO: NEW]_Mistica_Personajes_y_Criaturas_Legendarias.md
-CLASIFICACIÓN: [clasificacion: LORE_MISTICA_HECHIZOS]
-DESTINO_CORE: Manual Core/04_Libro_de_Campana/Mistica_Personajes_y_Criaturas_Legendarias.md
-AUTOR: Usuario (subdividido vía Jarvis / Larry)
+# Mística: Personajes y Criaturas Legendarias
 
-CONTENIDO DEL DOCUMENTO:
-## Personajes y Criaturas Legendarias
 - **El Espectro Invernal:** Poderoso espíritu elemental nacido de las leyendas de los Picos Nevados que bordean la fría **Apolonia** y **El Páramo**. Los viajeros de la Costa de los Espejos aseguran que anuncia los vendavales de vidrio molido y el frío antinatural que se filtra por las grietas de la Puerta de Hierro, capaz de congelar la voluntad y el alma.
 - **La Reina de Hielo:** Figura trágica de las crónicas apócrifas de **Apolonia** (Región Norte). Se cuenta que fue una poderosa criomante felina de los primeros siglos de la Ciudad de Plata cuya pena por un mundo perdido la transformó en un ser de pura escarcha. Su «lamento» inspiró proyectiles y conjuros de frío absoluto (como *Criotumba*) que buscan corazones cálidos para apagarlos.
 - **La Banshee del Grito Silencioso:** Espíritu trágico asociado a la **Zona Muerta** de **El Páramo** y al **Zumbido-Bajo** (20 Hz) de la Puerta de Hierro. Su grito no produce sonido audible en el aire amortiguado de las cumbres, sino una onda psiónica de desesperanza que golpea la mente y provoca colapsos sinápticos; los Monjes del Silencio la vinculan con los Espectros de Silencio que rompieron su voto.
@@ -16,16 +11,3 @@ CONTENIDO DEL DOCUMENTO:
 - **El Rey de Hierro:** Título infame de las crónicas de **Vulcania** y la **Caldera de Hueso**, ligado a los últimos y más despóticos monarcas de la **Era de los Reyes-Ingenieros** (Años 400–650, marcada por proyectos megalómanos como el inacabado *Coloso de Hierro*). La tradición popular —mezclada con viejos relatos *Cargo Cult* de «ciudadelas de acero» y forjadores subterráneos— lo recuerda como un maestro del magnetismo capaz de moldear el metal con la mente y encerrar a sus rivales en prisiones inquebrantables antes de la Gran Huelga del Año 650.
 - **Nosferatu:** Leyenda oscura *Cargo Cult* pre-Burbuja originada en novelas y crónicas góticas de los **Amos** sobre un linaje de «vampiros» de la mítica **Sylkaria** y su caudillo **Valerius, el Conde Eterno**. Aunque no existen vampiros clásicos en Breemont, cultos prohibidos de nigromantes y umbramantes adoptaron el nombre «Nosferatu» y los códigos atribuidos a Valerius para bautizar sus artes prohibidas de corrupción de la sangre y drenaje del alma.
 - **Lady Aranea:** Figura histórica envuelta en leyenda de los siglos de guerras y conspiraciones de Breemont (entre la *Guerra de los Quinientos Años* y el *Siglo de las Luces*), venerada como patrona oficiosa de espías. Los rumores la describen como una felina renegada o una exiliada de la **Selva de Tapices** (Oriente) que combinó hilos de seda y umbramancia, perfeccionando las técnicas de ocultación y trampas de sombra que hoy emplea el **Gremio de las Sombras** en las mansiones de **Olimpia**.
-
----
-
-OTROS DEPARTAMENTOS:
-- **[COMPLETADA] Lorena (Lore y Coherencia):** Armonizadas todas las referencias al canon de Breemont (enanos/Nosferatu/San Miguel como mitos *Cargo Cult* pre-Burbuja o reinterpretados vía Forjadores de Vulcania y cultos prohibidos; Káiser, el Rey de la Montaña armonizado con la Dinastía Káiser canina; El Rey de Hierro conectado a los Reyes-Ingenieros de Vulcania; resto anclado a Apolonia fría, Páramo, Abismo de Niebla, Oriente y Olimpia).
-- **[SUGERIDA] Davinci (Arte Conceptual):** Conceptualizar visualmente a `La Reina de Hielo`, `La Viuda Eléctrica` y `Lady Aranea`.
-- **[COMPLETADA] Shespy (Edición y Estilo):** Verificada ortografía RAE, coherencia de comillas latinas («»), extranjerismos (*Cargo Cult*), rangos numéricos y grafía oficial (**Breemont** / **Olimpia**), sin alterar lore.
-
-OBSERVACIONES TÉCNICAS:
-- Subdividido desde `NEW_Personajes_Lugares_Conceptos_Misticos.md` para facilitar su lectura y revisión por partes.
-- Revisión obligatoria de `Lorena` completada conforme a las reglas cerradas de canon (cultura *Cargo Cult*, ausencia de razas de fantasía clásica vivas y geografía oficial).
-
-[ESTADO: EN ESPERA]

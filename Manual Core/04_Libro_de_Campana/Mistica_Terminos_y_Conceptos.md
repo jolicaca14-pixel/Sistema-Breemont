@@ -1,10 +1,5 @@
-TITULO: [TIPO: NEW]_Mistica_Terminos_y_Conceptos.md
-CLASIFICACIÓN: [clasificacion: LORE_MISTICA_HECHIZOS]
-DESTINO_CORE: Manual Core/04_Libro_de_Campana/Mistica_Terminos_y_Conceptos.md
-AUTOR: Usuario (subdividido vía Jarvis / Larry)
+# Mística: Términos y Conceptos
 
-CONTENIDO DEL DOCUMENTO:
-## Términos y Conceptos
 - **Ascenso Abrasador:** Técnica de combate aéreo desarrollada por los monjes del **Templo del Sol Poniente** (santuario erigido frente al ocaso del **Sol Falso** mecánico e inspirado en los relatos *Cargo Cult* del fénix hallados en libros de los Amos), quienes sincronizan su salto con el ciclo de 12 horas del Helio-Núcleo para canalizar ráfagas ascendentes de fuego y luz.
 - **El Osario:** No es un lugar físico, sino el eco psíquico y plano etéreo donde resuenan las almas que han partido, especialmente denso sobre el **Cementerio de los Caídos** frente a la **Puerta de Hierro** y en la **Zona Muerta** de **El Páramo**. Los nigromantes y espiritistas pueden «escuchar» estos ecos para obtener información fragmentada de los muertos, práctica perseguida por Olimpia.
 - **Beso del Vampiro:** Técnica prohibida nombrada en honor a los relatos *Cargo Cult* pre-Burbuja sobre los «Condes Vampiro» de la mítica **Antigua Sylkaria** (tomados de textos oscuros de los Amos), cuya mordedura legendaria no solo extraía sangre, sino la esencia vital misma.
@@ -18,16 +13,3 @@ CONTENIDO DEL DOCUMENTO:
 - **Furia de Sol:** Término poético usado por los fotomantes devotos del **Sol Falso** y los artilleros del **Faro de Helios** (Apolonia) para describir la manifestación más destructiva de su poder: un rayo de energía solar concentrada.
 - **Ira de la Tierra:** Creencia de los chamanes de las tribus nómadas de los **Campos de Pan (Estepas Silenciosas)**, quienes consideran que el suelo es un ser vivo y los terremotos son manifestación de su furia. *(Secreto DM: los sismos recientes de los Años 950–1000 proceden en realidad del colapso de túneles en Aqueronte y la contracción de la Burbuja).*
 - **Atrofia de Sylkaria:** Conjuro de desgaste nombrado en honor a la mítica **Antigua Sylkaria** de los relatos *Cargo Cult* pre-Burbuja de los Amos, donde las historias situaban una plaga de debilidad y los cultos *Nosferatu* perfeccionaban su magia de agotamiento.
-
----
-
-OTROS DEPARTAMENTOS:
-- **[COMPLETADA] Lorena (Lore y Coherencia):** Armonizados todos los términos con la geografía y cosmología oficial de Breemont (elfos del Bosque Susurrante y Antigua Sylkaria integrados como leyendas *Cargo Cult* pre-Burbuja adoptadas por Tejedores y umbramantes; Montaña Silenciosa vinculada a El Páramo; Sol Poniente / Llama Sagrada / Furia de Sol alineados con el Sol Falso y el Faro de Helios; El Osario anclado a la Puerta de Hierro y la Zona Muerta; Noth integrado como Vacío exterior).
-- **[SUGERIDA] Dungy (Sistemas y Mecánicas):** Evaluar si alguno de estos conceptos requiere traducción a reglas o rasgos.
-- **[COMPLETADA] Shespy (Edición y Estilo):** Revisión ortotipográfica (RAE), cursiva en extranjerismos (*Doppelgangers*, *Cargo Cult*), concordancia de rango temporal (*Años 950–1000*) y verificación de comillas latinas («») y grafía oficial (**Breemont** / **Olimpia**), sin alterar lore.
-
-OBSERVACIONES TÉCNICAS:
-- Subdividido desde `NEW_Personajes_Lugares_Conceptos_Misticos.md` para facilitar su lectura y revisión por partes.
-- Revisión obligatoria de `Lorena` completada y alineada con `Manual Core/04_Libro_de_Campana/`.
-
-[ESTADO: EN ESPERA]

@@ -1,9 +1,3 @@
-TITULO: [TIPO: NEW]_Arte_Guia_Visual_Mistica_Entidades_Iconicas.md
-CLASIFICACIÓN: [clasificacion: ARTE_CONCEPTUAL]
-DESTINO_CORE: Manual Core/04_Libro_de_Campana/Arte_Guia_Visual_Mistica_Entidades_Iconicas.md
-AUTOR: Davinci
-
-CONTENIDO DEL DOCUMENTO:
 # Guía Visual de Mística: Entidades Legendarias, Fenómenos y Reliquias del Mito
 
 > *"En Breemont lo sagrado y lo monstruoso comparten el mismo origen: fragmentos de un mundo olvidado que nuestras mascotas despiertas convirtieron en religión, terror y hechicería."* — Davinci
@@ -232,17 +226,3 @@ CONTENIDO DEL DOCUMENTO:
 2. **Coherencia con las Regiones Canónicas:** Respetar las paletas ya fijadas en `Arte_Guia_Visual_Occidente_Abismo_de_Niebla.md` cuando las entidades compartan territorio (`Céfiro` y `La Viuda Eléctrica` heredan el Púrpura Abismo `#2E1A47`, Bruma Amatista `#5C3B7E`, Turquesa Eólico `#2AA198` y Relámpago Cian `#4DF0FF`).
 3. **Diferenciación entre Entidad Real e Iconografía Mítica:** Las entidades activas o encuentros (`La Viuda Eléctrica`, `El Espectro Invernal`, `La Banshee`) usan acabado pictórico inmersivo y atmosférico; los arquetipos *Cargo Cult* (`Káiser`, `San Miguel`, `Nosferatu`) deben presentarse preferentemente como **reliquias, estatuas, tapices o láminas de códice** para reforzar que son mitos reinterpretados y no razas humanas vivas.
 4. **Escala y Contraste de Luz:** Mantener siempre un punto focal lumínico dominante (el vacío absorbente de Noth, el oro del Sol Falso o el cian voltaico) y una referencia de escala animal-despierta para subrayar la grandeza o el horror del mito.
-
----
-
-OTROS DEPARTAMENTOS:
-- **[SUGERIDA] Lorena (Lore y Coherencia):** Confirmar que las reinterpretaciones visuales *Cargo Cult* de `Káiser`, `San Miguel` y `Nosferatu`, así como los detalles estéticos de `Las Fosas de Ma'karr` y `Noth`, respetan al 100% el secreto DM sin exponer spoilers en las láminas del Libro del Jugador.
-- **[SUGERIDA] Macos (Maquetación):** Definir dimensiones, márgenes, sangrados y ubicación editorial de las láminas de Mística dentro de `Manual Core/04_Libro_de_Campana/`.
-- **[SUGERIDA] Colon (Cartografía):** Coordinar la simbología cartográfica de `Las Fosas de Ma'karr` (Caldera de Hueso) y la estética de vientos de `Céfiro` (Occidente) con los iconos de los mapas regionales.
-
-OBSERVACIONES TÉCNICAS:
-- Guía visual alineada estrictamente con `Manual Core/04_Libro_de_Campana/Arte_Guia_Visual_Occidente_Abismo_de_Niebla.md` y los documentos canonizados `Propuesta/NEW_Mistica_Lugares_y_Objetos_Miticos.md` y `Propuesta/NEW_Mistica_Personajes_y_Criaturas_Legendarias.md`.
-- Se unificaron los códigos hex compartidos con Occidente (`#4DF0FF`, `#5C3B7E`, `#2AA198`) para garantizar continuidad cromática entre capítulos.
-- Todos los prompts de referencia se entregan en formato bilingüe (EN/ES) con códigos hex integrados para facilitar pruebas de generación o briefs directos a ilustradores.
-
-[ESTADO: EN ESPERA]

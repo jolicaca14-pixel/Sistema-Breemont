@@ -307,3 +307,15 @@ Pendiente: Revisión/aprobación de las nuevas propuestas y respaldo en Git.
 
 - **2026-12-12 — Playtest en cursiva de `PROPUESTA_Cap05_Combate_CaC_Reacciones_y_Dano.md` (Jugy):**
   - **Jugy** integró anotaciones en cursiva debajo de cada sección (§1–§5) sin alterar el texto de Dungy, alineadas con el combate estilo Nimble. Alertas principales: dominio de *Bloqueo con Escudo* sobre *Esquiva* (`INI +3` obsoleto), tanque invulnerable con Armadura `4` + Escudo `3` (`7` pasivo / `10` al bloquear) y desventaja de `FUE` sin incentivo frente a `TEC`/`PER`. Actualizado `Reporte/Estado_Documentos.md`.
+
+- **2026-12-12 — Traslado aprobado de `Mistica_Lugares_y_Objetos_Miticos.md`:**
+  - Integrado en `Manual Core/04_Libro_de_Campana/Mistica_Lugares_y_Objetos_Miticos.md` y movido a Tabla 3 en `Reporte/Estado_Documentos.md`.
+
+- **2026-12-12 — Traslado aprobado de 5 documentos (Mística + inauguración de `03_Bestiario/`):**
+  - Integrados en `Manual Core/` los 3 archivos de Mística/Arte y los 2 del Bestiario del Subsuelo (`El_Comodrilo.md` y `Subsuelo_Mugre_Viviente.md`), limpiados los 5 borradores de `Propuesta/` y actualizado `Reporte/Estado_Documentos.md`.
+
+[2026-12-13 22:08] - Lluvia de Ideas en Swarm (Personal Creativo + Revisiones Cruzadas)
+Archivo: Ideas/IDEA_*.md (8), Reporte/Estado_Documentos.md
+Acción: Orquestado swarm con el personal creativo (Dungy, Lorena, Davinci y Colon) generando 8 ideas breves (máx. 2 párrafos) en Ideas/ con [ESTADO: EN ESPERA]. Ejecutadas las 16 revisiones cruzadas solicitadas (incluyendo Jugy y Macos) en 2 oleadas sin colisiones y verificadas/registradas por Larry en Estado_Documentos.md.
+Estado: Completado
+Pendiente: Lectura del usuario para aprobar ([ESTADO: APROVADA]) o rechazar ([ESTADO: RECHAZADO]) las ideas que desee desarrollar.

@@ -1,9 +1,3 @@
-TITULO: [TIPO: NEW]_Bestiario_Subsuelo_Mugre_Viviente.md
-CLASIFICACIÓN: [clasificacion: BESTIARIO_MECANICAS]
-DESTINO_CORE: Manual Core/03_Bestiario/Subsuelo_Mugre_Viviente.md
-AUTOR: Usuario (integrado directamente como canon)
-
-CONTENIDO DEL DOCUMENTO:
 # BESTIARIO: Taxonomía de la Mugre Viviente (Subsuelo / Aqueronte)
 
 > **Región:** Subsuelo (Aqueronte y el Drenaje Profundo).  
@@ -136,20 +130,7 @@ Tortugas que no desarrollaron inteligencia humana como los Escamosos civilizados
 ---
 
 ## Resumen Ecológico del Drenaje *(Parodia oscura de un acuario sucio)*
-- **Depredador Apex:** *El Comodrilo* (mitad colchón, mitad bestia — ver `NEW_Bestiario_Subsuelo_El_Comodrilo.md`).
+- **Depredador Apex:** *El Comodrilo* (mitad colchón, mitad bestia — ver `El_Comodrilo.md`).
 - **Tanque:** *Tortuga de Guerra / Carcasa de Válvula* (la roca inamovible).
 - **Carroñeros:** *Cardumen de Neones Ciegos* (comen lo que los grandes dejan).
 - **Descomponedor:** *El Tapón* (recicla la materia orgánica en monstruosidad).
-
----
-
-OTROS DEPARTAMENTOS:
-- **[COMPLETADA] Dungy (Sistemas y Mecánicas):** Las 3 criaturas (*El Tapón*, *Cardumen de Neones Ciegos* y *La Tortuga de Guerra*) fueron migradas al formato oficial `2d6` blanco/negro, `ND`, `3` Acciones, `VIT`/`AGU`/`DC`, Armadura Natural y Nivel de Desafío de `Manual Core/` siguiendo la plantilla de `NEW_Bestiario_Subsuelo_El_Comodrilo.md` (2026-12-12).
-- **[SUGERIDA] Davinci (Arte Conceptual):** Ilustraciones de *El Tapón*, *Cardumen de Neones Ciegos* y *La Tortuga de Guerra (Carcasa de Válvula)*.
-- **[SUGERIDA] Jugy (Playtesting y Balance):** Validar en mesa la sinergia del drenaje de *Atasco* (`2 AGU + 2 VIT/turno`), la letalidad del *Cardumen* contra PJ con armadura metálica y la curva de *Volcar* (`ND 18`) de *La Tortuga de Guerra*.
-
-OBSERVACIONES TÉCNICAS:
-- Documento creado con lore y fichas canon definidas directamente por el usuario para `Manual Core/03_Bestiario/`.
-- Revisión mecánica obligatoria de Dungy completada (2026-12-12): eliminados valores temporales `d20` (`+3/+4/+5`, `CD 12/14`, `Defensa 9–20`, `PV 15–40`, `1d4`/`1d6`/`1d8`/`2d8`) y calibradas las 3 fichas bajo el motor oficial `MBP: Breemont`.
-
-[ESTADO: EN ESPERA]

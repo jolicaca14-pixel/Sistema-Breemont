@@ -198,3 +198,17 @@ Pendiente: Ninguno
 - **2026-12-12 — Separación y aprobación de `Peligro_Plaga_de_Cristal.md`:**
   - Extraída la Sección 1 (*La Plaga de Cristal*) de `Propuesta/NEW_Maestro_Peligros_Especificos_Breemont.md` y trasladada como documento aprobado independiente a `Manual Core/02_Libro_del_Maestro_de_Calabozo/Peligro_Plaga_de_Cristal.md`.
   - Actualizada la referencia cruzada en `NEW_Maestro_Peligros_Especificos_Breemont.md` (quedan los 5 peligros restantes en espera) y actualizado `Reporte/Estado_Documentos.md`.
+
+- **2026-12-12 — Aprobación y traslado de `Mistica_Lugares_y_Objetos_Miticos.md`:**
+  - Trasladado limpio a `Manual Core/04_Libro_de_Campana/Mistica_Lugares_y_Objetos_Miticos.md`, eliminado borrador de `Propuesta/` y actualizado `Reporte/Estado_Documentos.md`.
+
+- **2026-12-12 — Aprobación masiva (5 documentos: Mística + Bestiario del Subsuelo):**
+  - Trasladados a `Manual Core/04_Libro_de_Campana/`: `Mistica_Personajes_y_Criaturas_Legendarias.md`, `Mistica_Terminos_y_Conceptos.md`, `Arte_Guia_Visual_Mistica_Entidades_Iconicas.md`.
+  - Inaugurado `Manual Core/03_Bestiario/` con `El_Comodrilo.md` y `Subsuelo_Mugre_Viviente.md`.
+  - Eliminados los 5 borradores de `Propuesta/` y actualizado `Reporte/Estado_Documentos.md` (solo quedan **6 archivos** en `Propuesta/`).
+
+[2026-12-13] - Verificación y registro de 8 nuevas IDEA en Ideas/
+Archivo: Ideas/IDEA_*.md (8 archivos), Reporte/Estado_Documentos.md
+Acción: Verificados los 8 archivos IDEA creados (Descanso_y_Campamento, Escasez_Regional_y_Favor, Los_Testamentarios_del_Collar, La_Procesion_de_las_Campanas_Mudas, Arte_Escena_Rey_King_Size_Aqueronte, Arte_Identidad_Grafica_Union_de_Acero, Ruta_Subterranea_Sifon_de_las_Valvulas, Asentamiento_Fronterizo_Paso_del_Carrete_Roto). Todos cumplen límite de 2 párrafos en CONTENIDO DEL DOCUMENTO, conservan [ESTADO: EN ESPERA] intacto e incluyen sus 2 secciones de revisión correspondientes. Registrados los 8 en Tabla 1 (En Espera) de Reporte/Estado_Documentos.md sin alterar entradas previas.
+Estado: Completado
+Pendiente: Ninguno
